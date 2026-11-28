@@ -1,57 +1,6 @@
 {
  "signals": [
   {
-   "id": "FIL/USDT:USDT|long|1792942200000",
-   "symbol": "FIL/USDT:USDT",
-   "sym": "FIL",
-   "side": "long",
-   "tf": "15m",
-   "entry": 0.9207,
-   "sl": 0.9185321428571429,
-   "tp": 0.9250357142857141,
-   "zone": [
-    0.919,
-    0.9226
-   ],
-   "t": 1792944000000,
-   "status": "sl",
-   "closed": 1792944900000
-  },
-  {
-   "id": "SNDK/USDT:USDT|long|1792943100000",
-   "symbol": "SNDK/USDT:USDT",
-   "sym": "SNDK",
-   "side": "long",
-   "tf": "15m",
-   "entry": 1252.7,
-   "sl": 1245.5378571428573,
-   "tp": 1267.0242857142855,
-   "zone": [
-    1245.9,
-    1250.9
-   ],
-   "t": 1792944000000,
-   "status": "sl",
-   "closed": 1792974600000
-  },
-  {
-   "id": "RIVER/USDT:USDT|long|1792940400000",
-   "symbol": "RIVER/USDT:USDT",
-   "sym": "RIVER",
-   "side": "long",
-   "tf": "15m",
-   "entry": 1.009,
-   "sl": 1.0062499999999999,
-   "tp": 1.0145,
-   "zone": [
-    1.007,
-    1.011
-   ],
-   "t": 1792944000000,
-   "status": "sl",
-   "closed": 1792944900000
-  },
-  {
    "id": "TAO/USDT:USDT|long|1792953000000",
    "symbol": "TAO/USDT:USDT",
    "sym": "TAO",
@@ -5071,7 +5020,8 @@
     43.91
    ],
    "t": 1795861800000,
-   "status": "open"
+   "status": "sl",
+   "closed": 1795865400000
   },
   {
    "id": "QQQ/USDT:USDT|short|1795860900000",
@@ -5088,9 +5038,57 @@
    ],
    "t": 1795861800000,
    "status": "open"
+  },
+  {
+   "id": "YFI/USDT:USDT|short|1795887000000",
+   "symbol": "YFI/USDT:USDT",
+   "sym": "YFI",
+   "side": "short",
+   "tf": "15m",
+   "entry": 1549.0,
+   "sl": 1554.5285714285715,
+   "tp": 1537.942857142857,
+   "zone": [
+    1549.0,
+    1554.0
+   ],
+   "t": 1795889700000,
+   "status": "open"
+  },
+  {
+   "id": "TRUMP/USDT:USDT|short|1795887000000",
+   "symbol": "TRUMP/USDT:USDT",
+   "sym": "TRUMP",
+   "side": "short",
+   "tf": "15m",
+   "entry": 0.7395,
+   "sl": 0.7498642857142858,
+   "tp": 0.7187714285714286,
+   "zone": [
+    0.74,
+    0.7488
+   ],
+   "t": 1795889700000,
+   "status": "open"
+  },
+  {
+   "id": "UNI/USDT:USDT|short|1795888800000",
+   "symbol": "UNI/USDT:USDT",
+   "sym": "UNI",
+   "side": "short",
+   "tf": "15m",
+   "entry": 4.647,
+   "sl": 4.6679071428571435,
+   "tp": 4.605185714285714,
+   "zone": [
+    4.643,
+    4.666
+   ],
+   "t": 1795889700000,
+   "status": "open"
   }
  ],
- "updated": 1795860000000,
+ "updated": 1795888800000,
  "exchange": "okx",
  "tf": "15m"
 }
