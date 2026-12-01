@@ -4901,7 +4901,8 @@
     59700.0
    ],
    "t": 1796049000000,
-   "status": "open"
+   "status": "tp",
+   "closed": 1796049900000
   },
   {
    "id": "ZEC/USDT:USDT|short|1796046300000",
@@ -4917,7 +4918,8 @@
     771.5
    ],
    "t": 1796049000000,
-   "status": "open"
+   "status": "tp",
+   "closed": 1796050800000
   },
   {
    "id": "ETH/USDT:USDT|short|1796046300000",
@@ -4933,7 +4935,8 @@
     1660.36
    ],
    "t": 1796049000000,
-   "status": "open"
+   "status": "tp",
+   "closed": 1796052600000
   },
   {
    "id": "HYPE/USDT:USDT|short|1796046300000",
@@ -4949,7 +4952,8 @@
     65.236
    ],
    "t": 1796049000000,
-   "status": "open"
+   "status": "sl",
+   "closed": 1796058900000
   },
   {
    "id": "YFI/USDT:USDT|short|1796047200000",
@@ -4965,7 +4969,8 @@
     1581.0
    ],
    "t": 1796049000000,
-   "status": "open"
+   "status": "tp",
+   "closed": 1796051700000
   },
   {
    "id": "TAO/USDT:USDT|short|1796047200000",
@@ -4981,7 +4986,8 @@
     183.5
    ],
    "t": 1796049000000,
-   "status": "open"
+   "status": "tp",
+   "closed": 1796051700000
   },
   {
    "id": "TRUMP/USDT:USDT|short|1796047200000",
@@ -4997,7 +5003,8 @@
     0.7104
    ],
    "t": 1796049000000,
-   "status": "open"
+   "status": "sl",
+   "closed": 1796055300000
   },
   {
    "id": "SOL/USDT:USDT|short|1796046300000",
@@ -5013,7 +5020,8 @@
     71.75
    ],
    "t": 1796049000000,
-   "status": "open"
+   "status": "sl",
+   "closed": 1796076000000
   },
   {
    "id": "NVDA/USDT:USDT|short|1796040000000",
@@ -5029,7 +5037,8 @@
     150.31
    ],
    "t": 1796049000000,
-   "status": "open"
+   "status": "sl",
+   "closed": 1796054400000
   },
   {
    "id": "DASH/USDT:USDT|short|1796045400000",
@@ -5045,7 +5054,8 @@
     35.81
    ],
    "t": 1796049000000,
-   "status": "open"
+   "status": "sl",
+   "closed": 1796075100000
   },
   {
    "id": "FIL/USDT:USDT|short|1796046300000",
@@ -5061,7 +5071,8 @@
     0.5181
    ],
    "t": 1796049000000,
-   "status": "open"
+   "status": "tp",
+   "closed": 1796051700000
   },
   {
    "id": "INJ/USDT:USDT|short|1796045400000",
@@ -5077,10 +5088,11 @@
     5.861
    ],
    "t": 1796049000000,
-   "status": "open"
+   "status": "sl",
+   "closed": 1796058900000
   }
  ],
- "updated": 1796047200000,
+ "updated": 1796101200000,
  "exchange": "okx",
  "tf": "15m"
 }
