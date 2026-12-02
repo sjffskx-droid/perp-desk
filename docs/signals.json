@@ -1,23 +1,6 @@
 {
  "signals": [
   {
-   "id": "SNXX/USDT:USDT|long|1793058300000",
-   "symbol": "SNXX/USDT:USDT",
-   "sym": "SNXX",
-   "side": "long",
-   "tf": "15m",
-   "entry": 8.688,
-   "sl": 8.511071428571428,
-   "tp": 9.041857142857145,
-   "zone": [
-    8.518,
-    8.577
-   ],
-   "t": 1793059200000,
-   "status": "sl",
-   "closed": 1793069100000
-  },
-  {
    "id": "BNB/USDT:USDT|short|1793075400000",
    "symbol": "BNB/USDT:USDT",
    "sym": "BNB",
@@ -5090,9 +5073,25 @@
    "t": 1796049000000,
    "status": "sl",
    "closed": 1796058900000
+  },
+  {
+   "id": "OKB/USDT:USDT|long|1796238000000",
+   "symbol": "OKB/USDT:USDT",
+   "sym": "OKB",
+   "side": "long",
+   "tf": "15m",
+   "entry": 86.6,
+   "sl": 86.44078571428571,
+   "tp": 86.91842857142856,
+   "zone": [
+    86.46,
+    86.59
+   ],
+   "t": 1796247000000,
+   "status": "open"
   }
  ],
- "updated": 1796169600000,
+ "updated": 1796245200000,
  "exchange": "okx",
  "tf": "15m"
 }
