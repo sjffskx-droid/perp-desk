@@ -1,23 +1,6 @@
 {
  "signals": [
   {
-   "id": "AAVE/USDT:USDT|short|1793093400000",
-   "symbol": "AAVE/USDT:USDT",
-   "sym": "AAVE",
-   "side": "short",
-   "tf": "15m",
-   "entry": 130.47,
-   "sl": 131.0337142857143,
-   "tp": 129.3425714285714,
-   "zone": [
-    130.45,
-    130.97
-   ],
-   "t": 1793097000000,
-   "status": "sl",
-   "closed": 1793097900000
-  },
-  {
    "id": "GIGGLE/USDT:USDT|short|1793095200000",
    "symbol": "GIGGLE/USDT:USDT",
    "sym": "GIGGLE",
@@ -5003,7 +4986,8 @@
     52655.0
    ],
    "t": 1796379300000,
-   "status": "open"
+   "status": "sl",
+   "closed": 1796391000000
   },
   {
    "id": "BNB/USDT:USDT|short|1796370300000",
@@ -5019,7 +5003,8 @@
     508.19
    ],
    "t": 1796379300000,
-   "status": "open"
+   "status": "sl",
+   "closed": 1796386500000
   },
   {
    "id": "HYPE/USDT:USDT|short|1796373000000",
@@ -5051,7 +5036,8 @@
     80.87
    ],
    "t": 1796379300000,
-   "status": "open"
+   "status": "tp",
+   "closed": 1796381100000
   },
   {
    "id": "TRUMP/USDT:USDT|short|1796377500000",
@@ -5067,7 +5053,8 @@
     0.8281
    ],
    "t": 1796379300000,
-   "status": "open"
+   "status": "tp",
+   "closed": 1796381100000
   },
   {
    "id": "MU/USDT:USDT|long|1796378400000",
@@ -5083,10 +5070,27 @@
     731.79
    ],
    "t": 1796380200000,
+   "status": "sl",
+   "closed": 1796384700000
+  },
+  {
+   "id": "INJ/USDT:USDT|short|1796409000000",
+   "symbol": "INJ/USDT:USDT",
+   "sym": "INJ",
+   "side": "short",
+   "tf": "15m",
+   "entry": 6.132,
+   "sl": 6.181071428571428,
+   "tp": 6.033857142857142,
+   "zone": [
+    6.074,
+    6.172
+   ],
+   "t": 1796410800000,
    "status": "open"
   }
  ],
- "updated": 1796378400000,
+ "updated": 1796410800000,
  "exchange": "okx",
  "tf": "15m"
 }
