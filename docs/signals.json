@@ -1,108 +1,6 @@
 {
  "signals": [
   {
-   "id": "BNB/USDT:USDT|short|1793075400000",
-   "symbol": "BNB/USDT:USDT",
-   "sym": "BNB",
-   "side": "short",
-   "tf": "15m",
-   "entry": 737.26,
-   "sl": 739.953357142857,
-   "tp": 731.8732857142859,
-   "zone": [
-    737.68,
-    739.8
-   ],
-   "t": 1793077200000,
-   "status": "sl",
-   "closed": 1793097900000
-  },
-  {
-   "id": "BTW/USDT:USDT|long|1793075400000",
-   "symbol": "BTW/USDT:USDT",
-   "sym": "BTW",
-   "side": "long",
-   "tf": "15m",
-   "entry": 1.3144,
-   "sl": 1.2711778571428571,
-   "tp": 1.4008442857142858,
-   "zone": [
-    1.2763,
-    1.3091
-   ],
-   "t": 1793077200000,
-   "status": "tp",
-   "closed": 1793079000000
-  },
-  {
-   "id": "BNB/USDT:USDT|short|1793082600000",
-   "symbol": "BNB/USDT:USDT",
-   "sym": "BNB",
-   "side": "short",
-   "tf": "15m",
-   "entry": 738.43,
-   "sl": 739.0963571428571,
-   "tp": 737.0972857142857,
-   "zone": [
-    737.48,
-    738.92
-   ],
-   "t": 1793097000000,
-   "status": "sl",
-   "closed": 1793097900000
-  },
-  {
-   "id": "TAO/USDT:USDT|short|1793092500000",
-   "symbol": "TAO/USDT:USDT",
-   "sym": "TAO",
-   "side": "short",
-   "tf": "15m",
-   "entry": 248.17,
-   "sl": 248.51357142857142,
-   "tp": 247.4828571428571,
-   "zone": [
-    247.73,
-    248.39
-   ],
-   "t": 1793097000000,
-   "status": "sl",
-   "closed": 1793097900000
-  },
-  {
-   "id": "OKB/USDT:USDT|short|1793095200000",
-   "symbol": "OKB/USDT:USDT",
-   "sym": "OKB",
-   "side": "short",
-   "tf": "15m",
-   "entry": 108.21,
-   "sl": 108.38271428571429,
-   "tp": 107.86457142857141,
-   "zone": [
-    108.15,
-    108.35
-   ],
-   "t": 1793097000000,
-   "status": "sl",
-   "closed": 1793097900000
-  },
-  {
-   "id": "FIL/USDT:USDT|short|1793093400000",
-   "symbol": "FIL/USDT:USDT",
-   "sym": "FIL",
-   "side": "short",
-   "tf": "15m",
-   "entry": 0.8946,
-   "sl": 0.8984442857142857,
-   "tp": 0.8869114285714285,
-   "zone": [
-    0.8943,
-    0.8979
-   ],
-   "t": 1793097000000,
-   "status": "sl",
-   "closed": 1793097900000
-  },
-  {
    "id": "AAVE/USDT:USDT|short|1793093400000",
    "symbol": "AAVE/USDT:USDT",
    "sym": "AAVE",
@@ -5090,9 +4988,105 @@
    "t": 1796247000000,
    "status": "sl",
    "closed": 1796247900000
+  },
+  {
+   "id": "BTC/USDT:USDT|short|1796367600000",
+   "symbol": "BTC/USDT:USDT",
+   "sym": "BTC",
+   "side": "short",
+   "tf": "15m",
+   "entry": 51689.1,
+   "sl": 52721.16428571429,
+   "tp": 49624.97142857142,
+   "zone": [
+    51869.2,
+    52655.0
+   ],
+   "t": 1796379300000,
+   "status": "open"
+  },
+  {
+   "id": "BNB/USDT:USDT|short|1796370300000",
+   "symbol": "BNB/USDT:USDT",
+   "sym": "BNB",
+   "side": "short",
+   "tf": "15m",
+   "entry": 504.7,
+   "sl": 508.72335714285714,
+   "tp": 496.6532857142857,
+   "zone": [
+    504.75,
+    508.19
+   ],
+   "t": 1796379300000,
+   "status": "open"
+  },
+  {
+   "id": "HYPE/USDT:USDT|short|1796373000000",
+   "symbol": "HYPE/USDT:USDT",
+   "sym": "HYPE",
+   "side": "short",
+   "tf": "15m",
+   "entry": 63.583,
+   "sl": 64.97302142857143,
+   "tp": 60.80295714285714,
+   "zone": [
+    63.291,
+    64.868
+   ],
+   "t": 1796379300000,
+   "status": "open"
+  },
+  {
+   "id": "OKB/USDT:USDT|short|1796370300000",
+   "symbol": "OKB/USDT:USDT",
+   "sym": "OKB",
+   "side": "short",
+   "tf": "15m",
+   "entry": 80.71,
+   "sl": 80.94578571428572,
+   "tp": 80.23842857142854,
+   "zone": [
+    80.44,
+    80.87
+   ],
+   "t": 1796379300000,
+   "status": "open"
+  },
+  {
+   "id": "TRUMP/USDT:USDT|short|1796377500000",
+   "symbol": "TRUMP/USDT:USDT",
+   "sym": "TRUMP",
+   "side": "short",
+   "tf": "15m",
+   "entry": 0.8239,
+   "sl": 0.8293157142857143,
+   "tp": 0.8130685714285714,
+   "zone": [
+    0.818,
+    0.8281
+   ],
+   "t": 1796379300000,
+   "status": "open"
+  },
+  {
+   "id": "MU/USDT:USDT|long|1796378400000",
+   "symbol": "MU/USDT:USDT",
+   "sym": "MU",
+   "side": "long",
+   "tf": "15m",
+   "entry": 731.52,
+   "sl": 726.5252857142857,
+   "tp": 741.5094285714285,
+   "zone": [
+    726.97,
+    731.79
+   ],
+   "t": 1796380200000,
+   "status": "open"
   }
  ],
- "updated": 1796331600000,
+ "updated": 1796378400000,
  "exchange": "okx",
  "tf": "15m"
 }
