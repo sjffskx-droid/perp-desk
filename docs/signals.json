@@ -1,40 +1,6 @@
 {
  "signals": [
   {
-   "id": "GIGGLE/USDT:USDT|short|1793095200000",
-   "symbol": "GIGGLE/USDT:USDT",
-   "sym": "GIGGLE",
-   "side": "short",
-   "tf": "15m",
-   "entry": 30.01,
-   "sl": 30.138214285714287,
-   "tp": 29.75357142857143,
-   "zone": [
-    30.01,
-    30.12
-   ],
-   "t": 1793097000000,
-   "status": "sl",
-   "closed": 1793097900000
-  },
-  {
-   "id": "KORU/USDT:USDT|short|1793079000000",
-   "symbol": "KORU/USDT:USDT",
-   "sym": "KORU",
-   "side": "short",
-   "tf": "15m",
-   "entry": 11.51,
-   "sl": 11.580214285714286,
-   "tp": 11.369571428571428,
-   "zone": [
-    11.46,
-    11.57
-   ],
-   "t": 1793097000000,
-   "status": "sl",
-   "closed": 1793097900000
-  },
-  {
    "id": "UNI/USDT:USDT|short|1793093400000",
    "symbol": "UNI/USDT:USDT",
    "sym": "UNI",
@@ -5020,7 +4986,8 @@
     64.868
    ],
    "t": 1796379300000,
-   "status": "open"
+   "status": "tp",
+   "closed": 1796424300000
   },
   {
    "id": "OKB/USDT:USDT|short|1796370300000",
@@ -5087,10 +5054,43 @@
     6.172
    ],
    "t": 1796410800000,
+   "status": "tp",
+   "closed": 1796414400000
+  },
+  {
+   "id": "YFI/USDT:USDT|short|1796434200000",
+   "symbol": "YFI/USDT:USDT",
+   "sym": "YFI",
+   "side": "short",
+   "tf": "15m",
+   "entry": 1241.0,
+   "sl": 1276.2357142857143,
+   "tp": 1170.5285714285715,
+   "zone": [
+    1252.0,
+    1272.0
+   ],
+   "t": 1796435100000,
+   "status": "open"
+  },
+  {
+   "id": "TRUMP/USDT:USDT|short|1796434200000",
+   "symbol": "TRUMP/USDT:USDT",
+   "sym": "TRUMP",
+   "side": "short",
+   "tf": "15m",
+   "entry": 0.6674,
+   "sl": 0.6906092857142857,
+   "tp": 0.6209814285714286,
+   "zone": [
+    0.6737,
+    0.688
+   ],
+   "t": 1796435100000,
    "status": "open"
   }
  ],
- "updated": 1796410800000,
+ "updated": 1796436000000,
  "exchange": "okx",
  "tf": "15m"
 }
