@@ -1,23 +1,6 @@
 {
  "signals": [
   {
-   "id": "XAU/USDT:USDT|short|1793226600000",
-   "symbol": "XAU/USDT:USDT",
-   "sym": "XAU",
-   "side": "short",
-   "tf": "15m",
-   "entry": 4072.7,
-   "sl": 4075.511428571429,
-   "tp": 4067.0771428571416,
-   "zone": [
-    4071.9,
-    4074.8
-   ],
-   "t": 1793236500000,
-   "status": "tp",
-   "closed": 1793237400000
-  },
-  {
    "id": "SPCX/USDT:USDT|long|1793232900000",
    "symbol": "SPCX/USDT:USDT",
    "sym": "SPCX",
@@ -4952,7 +4935,8 @@
     43499.9
    ],
    "t": 1796495400000,
-   "status": "open"
+   "status": "sl",
+   "closed": 1796499000000
   },
   {
    "id": "ZEC/USDT:USDT|long|1796491800000",
@@ -4984,7 +4968,8 @@
     1281.0
    ],
    "t": 1796495400000,
-   "status": "open"
+   "status": "tp",
+   "closed": 1796508000000
   },
   {
    "id": "OKB/USDT:USDT|long|1796490900000",
@@ -5000,7 +4985,8 @@
     69.78
    ],
    "t": 1796495400000,
-   "status": "open"
+   "status": "sl",
+   "closed": 1796510700000
   },
   {
    "id": "ICP/USDT:USDT|long|1796490900000",
@@ -5016,7 +5002,8 @@
     1.501
    ],
    "t": 1796495400000,
-   "status": "open"
+   "status": "tp",
+   "closed": 1796502600000
   },
   {
    "id": "AAVE/USDT:USDT|long|1796490900000",
@@ -5032,7 +5019,8 @@
     74.8
    ],
    "t": 1796495400000,
-   "status": "open"
+   "status": "tp",
+   "closed": 1796505300000
   },
   {
    "id": "QUANT/USDT:USDT|long|1796490900000",
@@ -5048,7 +5036,8 @@
     112.4
    ],
    "t": 1796495400000,
-   "status": "open"
+   "status": "sl",
+   "closed": 1796499000000
   },
   {
    "id": "SUI/USDT:USDT|long|1796490900000",
@@ -5080,10 +5069,27 @@
     3.704
    ],
    "t": 1796495400000,
+   "status": "sl",
+   "closed": 1796499000000
+  },
+  {
+   "id": "DASH/USDT:USDT|short|1796510700000",
+   "symbol": "DASH/USDT:USDT",
+   "sym": "DASH",
+   "side": "short",
+   "tf": "15m",
+   "entry": 27.64,
+   "sl": 27.992571428571427,
+   "tp": 26.934857142857147,
+   "zone": [
+    27.75,
+    27.97
+   ],
+   "t": 1796517000000,
    "status": "open"
   }
  ],
- "updated": 1796493600000,
+ "updated": 1796515200000,
  "exchange": "okx",
  "tf": "15m"
 }
