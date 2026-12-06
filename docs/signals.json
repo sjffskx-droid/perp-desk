@@ -1,40 +1,6 @@
 {
  "signals": [
   {
-   "id": "GOOGL/USDT:USDT|long|1793232000000",
-   "symbol": "GOOGL/USDT:USDT",
-   "sym": "GOOGL",
-   "side": "long",
-   "tf": "15m",
-   "entry": 294.86,
-   "sl": 292.9680714285714,
-   "tp": 298.6438571428572,
-   "zone": [
-    293.12,
-    294.34
-   ],
-   "t": 1793236500000,
-   "status": "sl",
-   "closed": 1793238300000
-  },
-  {
-   "id": "GIGGLE/USDT:USDT|short|1793234700000",
-   "symbol": "GIGGLE/USDT:USDT",
-   "sym": "GIGGLE",
-   "side": "short",
-   "tf": "15m",
-   "entry": 31.34,
-   "sl": 31.53035714285714,
-   "tp": 30.959285714285716,
-   "zone": [
-    31.43,
-    31.52
-   ],
-   "t": 1793236500000,
-   "status": "tp",
-   "closed": 1793238300000
-  },
-  {
    "id": "KORU/USDT:USDT|short|1793281500000",
    "symbol": "KORU/USDT:USDT",
    "sym": "KORU",
@@ -4935,7 +4901,8 @@
     815.33
    ],
    "t": 1796495400000,
-   "status": "open"
+   "status": "sl",
+   "closed": 1796563800000
   },
   {
    "id": "YFI/USDT:USDT|long|1796490900000",
@@ -5087,10 +5054,43 @@
     46.25
    ],
    "t": 1796544900000,
+   "status": "tp",
+   "closed": 1796547600000
+  },
+  {
+   "id": "BTW/USDT:USDT|short|1796575500000",
+   "symbol": "BTW/USDT:USDT",
+   "sym": "BTW",
+   "side": "short",
+   "tf": "15m",
+   "entry": 2.6945,
+   "sl": 2.797309285714286,
+   "tp": 2.4888814285714287,
+   "zone": [
+    2.7019,
+    2.7896
+   ],
+   "t": 1796576400000,
+   "status": "open"
+  },
+  {
+   "id": "SUI/USDT:USDT|long|1796570100000",
+   "symbol": "SUI/USDT:USDT",
+   "sym": "SUI",
+   "side": "long",
+   "tf": "15m",
+   "entry": 0.5935,
+   "sl": 0.5888514285714286,
+   "tp": 0.6027971428571429,
+   "zone": [
+    0.5894,
+    0.594
+   ],
+   "t": 1796576400000,
    "status": "open"
   }
  ],
- "updated": 1796544000000,
+ "updated": 1796576400000,
  "exchange": "okx",
  "tf": "15m"
 }
