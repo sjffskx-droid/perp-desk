@@ -1,23 +1,6 @@
 {
  "signals": [
   {
-   "id": "SPCX/USDT:USDT|long|1793232900000",
-   "symbol": "SPCX/USDT:USDT",
-   "sym": "SPCX",
-   "side": "long",
-   "tf": "15m",
-   "entry": 144.07,
-   "sl": 143.8175,
-   "tp": 144.575,
-   "zone": [
-    143.85,
-    144.06
-   ],
-   "t": 1793236500000,
-   "status": "sl",
-   "closed": 1793237400000
-  },
-  {
    "id": "GOOGL/USDT:USDT|long|1793232000000",
    "symbol": "GOOGL/USDT:USDT",
    "sym": "GOOGL",
@@ -5053,7 +5036,8 @@
     0.5496
    ],
    "t": 1796495400000,
-   "status": "open"
+   "status": "tp",
+   "closed": 1796522400000
   },
   {
    "id": "UNI/USDT:USDT|long|1796490900000",
@@ -5086,10 +5070,27 @@
     27.97
    ],
    "t": 1796517000000,
+   "status": "sl",
+   "closed": 1796527800000
+  },
+  {
+   "id": "XAG/USDT:USDT|long|1796543100000",
+   "symbol": "XAG/USDT:USDT",
+   "sym": "XAG",
+   "side": "long",
+   "tf": "15m",
+   "entry": 46.24,
+   "sl": 46.217214285714284,
+   "tp": 46.28557142857144,
+   "zone": [
+    46.22,
+    46.25
+   ],
+   "t": 1796544900000,
    "status": "open"
   }
  ],
- "updated": 1796515200000,
+ "updated": 1796544000000,
  "exchange": "okx",
  "tf": "15m"
 }
