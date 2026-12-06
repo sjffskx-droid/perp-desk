@@ -1,57 +1,6 @@
 {
  "signals": [
   {
-   "id": "KORU/USDT:USDT|short|1793281500000",
-   "symbol": "KORU/USDT:USDT",
-   "sym": "KORU",
-   "side": "short",
-   "tf": "15m",
-   "entry": 12.74,
-   "sl": 12.757142857142858,
-   "tp": 12.705714285714285,
-   "zone": [
-    12.66,
-    12.74
-   ],
-   "t": 1793283300000,
-   "status": "sl",
-   "closed": 1793284200000
-  },
-  {
-   "id": "GIGGLE/USDT:USDT|long|1793277000000",
-   "symbol": "GIGGLE/USDT:USDT",
-   "sym": "GIGGLE",
-   "side": "long",
-   "tf": "15m",
-   "entry": 31.0,
-   "sl": 30.80635714285714,
-   "tp": 31.387285714285717,
-   "zone": [
-    30.82,
-    30.97
-   ],
-   "t": 1793283300000,
-   "status": "tp",
-   "closed": 1793286000000
-  },
-  {
-   "id": "CL/USDT:USDT|long|1793301300000",
-   "symbol": "CL/USDT:USDT",
-   "sym": "CL",
-   "side": "long",
-   "tf": "15m",
-   "entry": 102.35,
-   "sl": 102.076,
-   "tp": 102.898,
-   "zone": [
-    102.11,
-    102.41
-   ],
-   "t": 1793302200000,
-   "status": "tp",
-   "closed": 1793303100000
-  },
-  {
    "id": "XPD/USDT:USDT|short|1793295900000",
    "symbol": "XPD/USDT:USDT",
    "sym": "XPD",
@@ -5071,7 +5020,8 @@
     2.7896
    ],
    "t": 1796576400000,
-   "status": "open"
+   "status": "sl",
+   "closed": 1796577300000
   },
   {
    "id": "SUI/USDT:USDT|long|1796570100000",
@@ -5087,10 +5037,59 @@
     0.594
    ],
    "t": 1796576400000,
+   "status": "sl",
+   "closed": 1796580900000
+  },
+  {
+   "id": "BTC/USDT:USDT|short|1796594400000",
+   "symbol": "BTC/USDT:USDT",
+   "sym": "BTC",
+   "side": "short",
+   "tf": "15m",
+   "entry": 46411.0,
+   "sl": 46763.18785714286,
+   "tp": 45706.62428571428,
+   "zone": [
+    46470.0,
+    46728.4
+   ],
+   "t": 1796598900000,
+   "status": "open"
+  },
+  {
+   "id": "XAU/USDT:USDT|long|1796598000000",
+   "symbol": "XAU/USDT:USDT",
+   "sym": "XAU",
+   "side": "long",
+   "tf": "15m",
+   "entry": 3807.6,
+   "sl": 3795.013571428571,
+   "tp": 3832.7728571428574,
+   "zone": [
+    3795.7,
+    3807.6
+   ],
+   "t": 1796598900000,
+   "status": "open"
+  },
+  {
+   "id": "HYPE/USDT:USDT|short|1796597100000",
+   "symbol": "HYPE/USDT:USDT",
+   "sym": "HYPE",
+   "side": "short",
+   "tf": "15m",
+   "entry": 62.741,
+   "sl": 63.32742857142857,
+   "tp": 61.56814285714286,
+   "zone": [
+    62.774,
+    63.278
+   ],
+   "t": 1796598900000,
    "status": "open"
   }
  ],
- "updated": 1796576400000,
+ "updated": 1796598000000,
  "exchange": "okx",
  "tf": "15m"
 }
