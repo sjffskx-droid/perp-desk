@@ -1,23 +1,6 @@
 {
  "signals": [
   {
-   "id": "XPD/USDT:USDT|short|1793295900000",
-   "symbol": "XPD/USDT:USDT",
-   "sym": "XPD",
-   "side": "short",
-   "tf": "15m",
-   "entry": 1008.3,
-   "sl": 1010.5371428571428,
-   "tp": 1003.8257142857142,
-   "zone": [
-    1008.9,
-    1010.3
-   ],
-   "t": 1793302200000,
-   "status": "sl",
-   "closed": 1793304000000
-  },
-  {
    "id": "SKHYNIX/USDT:USDT|short|1793296800000",
    "symbol": "SKHYNIX/USDT:USDT",
    "sym": "SKHYNIX",
@@ -5090,9 +5073,25 @@
    "t": 1796598900000,
    "status": "tp",
    "closed": 1796604300000
+  },
+  {
+   "id": "VVV/USDT:USDT|short|1796641200000",
+   "symbol": "VVV/USDT:USDT",
+   "sym": "VVV",
+   "side": "short",
+   "tf": "15m",
+   "entry": 24.461,
+   "sl": 24.835885714285716,
+   "tp": 23.711228571428563,
+   "zone": [
+    24.672,
+    24.803
+   ],
+   "t": 1796659200000,
+   "status": "open"
   }
  ],
- "updated": 1796616000000,
+ "updated": 1796659200000,
  "exchange": "okx",
  "tf": "15m"
 }
