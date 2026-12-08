@@ -1,40 +1,6 @@
 {
  "signals": [
   {
-   "id": "SKHYNIX/USDT:USDT|short|1793296800000",
-   "symbol": "SKHYNIX/USDT:USDT",
-   "sym": "SKHYNIX",
-   "side": "short",
-   "tf": "15m",
-   "entry": 1128.1,
-   "sl": 1133.7414285714285,
-   "tp": 1116.8171428571427,
-   "zone": [
-    1130.8,
-    1133.2
-   ],
-   "t": 1793302200000,
-   "status": "sl",
-   "closed": 1793303100000
-  },
-  {
-   "id": "DASH/USDT:USDT|long|1793331000000",
-   "symbol": "DASH/USDT:USDT",
-   "sym": "DASH",
-   "side": "long",
-   "tf": "15m",
-   "entry": 47.83,
-   "sl": 47.21228571428571,
-   "tp": 49.06542857142857,
-   "zone": [
-    47.26,
-    47.75
-   ],
-   "t": 1793332800000,
-   "status": "tp",
-   "closed": 1793345400000
-  },
-  {
    "id": "INJ/USDT:USDT|short|1793318400000",
    "symbol": "INJ/USDT:USDT",
    "sym": "INJ",
@@ -5088,10 +5054,43 @@
     24.803
    ],
    "t": 1796659200000,
+   "status": "sl",
+   "closed": 1796666400000
+  },
+  {
+   "id": "YFI/USDT:USDT|short|1796703300000",
+   "symbol": "YFI/USDT:USDT",
+   "sym": "YFI",
+   "side": "short",
+   "tf": "15m",
+   "entry": 1426.0,
+   "sl": 1435.6642857142858,
+   "tp": 1406.6714285714284,
+   "zone": [
+    1428.0,
+    1435.0
+   ],
+   "t": 1796706000000,
+   "status": "open"
+  },
+  {
+   "id": "BZ/USDT:USDT|short|1796686200000",
+   "symbol": "BZ/USDT:USDT",
+   "sym": "BZ",
+   "side": "short",
+   "tf": "15m",
+   "entry": 89.22,
+   "sl": 89.28378571428571,
+   "tp": 89.09242857142857,
+   "zone": [
+    89.21,
+    89.27
+   ],
+   "t": 1796706000000,
    "status": "open"
   }
  ],
- "updated": 1796659200000,
+ "updated": 1796706000000,
  "exchange": "okx",
  "tf": "15m"
 }
