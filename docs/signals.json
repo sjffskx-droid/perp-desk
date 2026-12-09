@@ -1,23 +1,6 @@
 {
  "signals": [
   {
-   "id": "LIT/USDT:USDT|short|1793351700000",
-   "symbol": "LIT/USDT:USDT",
-   "sym": "LIT",
-   "side": "short",
-   "tf": "15m",
-   "entry": 2.8044,
-   "sl": 2.8764692857142857,
-   "tp": 2.660261428571428,
-   "zone": [
-    2.8374,
-    2.8731
-   ],
-   "t": 1793356200000,
-   "status": "sl",
-   "closed": 1793370600000
-  },
-  {
    "id": "WLD/USDT:USDT|long|1793376900000",
    "symbol": "WLD/USDT:USDT",
    "sym": "WLD",
@@ -5037,7 +5020,8 @@
     47517.5
    ],
    "t": 1796781600000,
-   "status": "open"
+   "status": "sl",
+   "closed": 1796782500000
   },
   {
    "id": "XAU/USDT:USDT|short|1796780700000",
@@ -5053,7 +5037,8 @@
     3766.5
    ],
    "t": 1796781600000,
-   "status": "open"
+   "status": "sl",
+   "closed": 1796785200000
   },
   {
    "id": "XPT/USDT:USDT|short|1796778000000",
@@ -5069,7 +5054,8 @@
     1357.2
    ],
    "t": 1796781600000,
-   "status": "open"
+   "status": "tp",
+   "closed": 1796783400000
   },
   {
    "id": "KORU/USDT:USDT|short|1796737500000",
@@ -5085,10 +5071,27 @@
     7.523
    ],
    "t": 1796781600000,
+   "status": "sl",
+   "closed": 1796826600000
+  },
+  {
+   "id": "OKB/USDT:USDT|long|1796826600000",
+   "symbol": "OKB/USDT:USDT",
+   "sym": "OKB",
+   "side": "long",
+   "tf": "15m",
+   "entry": 81.64,
+   "sl": 81.36578571428572,
+   "tp": 82.18842857142856,
+   "zone": [
+    81.42,
+    81.74
+   ],
+   "t": 1796828400000,
    "status": "open"
   }
  ],
- "updated": 1796781600000,
+ "updated": 1796828400000,
  "exchange": "okx",
  "tf": "15m"
 }
