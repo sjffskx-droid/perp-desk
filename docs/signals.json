@@ -1,40 +1,6 @@
 {
  "signals": [
   {
-   "id": "BNB/USDT:USDT|long|1793449800000",
-   "symbol": "BNB/USDT:USDT",
-   "sym": "BNB",
-   "side": "long",
-   "tf": "15m",
-   "entry": 705.48,
-   "sl": 704.3216428571429,
-   "tp": 707.7967142857142,
-   "zone": [
-    704.44,
-    705.39
-   ],
-   "t": 1793450700000,
-   "status": "sl",
-   "closed": 1793454300000
-  },
-  {
-   "id": "OKB/USDT:USDT|long|1793449800000",
-   "symbol": "OKB/USDT:USDT",
-   "sym": "OKB",
-   "side": "long",
-   "tf": "15m",
-   "entry": 110.81,
-   "sl": 110.69228571428572,
-   "tp": 111.04542857142857,
-   "zone": [
-    110.72,
-    111.0
-   ],
-   "t": 1793450700000,
-   "status": "sl",
-   "closed": 1793451600000
-  },
-  {
    "id": "ICP/USDT:USDT|long|1793448900000",
    "symbol": "ICP/USDT:USDT",
    "sym": "ICP",
@@ -5071,7 +5037,8 @@
     45.81
    ],
    "t": 1796880600000,
-   "status": "open"
+   "status": "sl",
+   "closed": 1796881500000
   },
   {
    "id": "CL/USDT:USDT|long|1796877000000",
@@ -5087,10 +5054,43 @@
     81.4
    ],
    "t": 1796880600000,
+   "status": "sl",
+   "closed": 1796887800000
+  },
+  {
+   "id": "BTC/USDT:USDT|short|1796935500000",
+   "symbol": "BTC/USDT:USDT",
+   "sym": "BTC",
+   "side": "short",
+   "tf": "15m",
+   "entry": 47299.4,
+   "sl": 47664.96642857143,
+   "tp": 46568.26714285714,
+   "zone": [
+    47466.6,
+    47644.9
+   ],
+   "t": 1796938200000,
+   "status": "open"
+  },
+  {
+   "id": "KORU/USDT:USDT|short|1796935500000",
+   "symbol": "KORU/USDT:USDT",
+   "sym": "KORU",
+   "side": "short",
+   "tf": "15m",
+   "entry": 6.749,
+   "sl": 6.942228571428571,
+   "tp": 6.362542857142857,
+   "zone": [
+    6.85,
+    6.933
+   ],
+   "t": 1796938200000,
    "status": "open"
   }
  ],
- "updated": 1796878800000,
+ "updated": 1796936400000,
  "exchange": "okx",
  "tf": "15m"
 }
