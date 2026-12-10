@@ -1,40 +1,6 @@
 {
  "signals": [
   {
-   "id": "WLD/USDT:USDT|long|1793376900000",
-   "symbol": "WLD/USDT:USDT",
-   "sym": "WLD",
-   "side": "long",
-   "tf": "15m",
-   "entry": 0.4113,
-   "sl": 0.4064085714285714,
-   "tp": 0.4210828571428572,
-   "zone": [
-    0.4069,
-    0.4106
-   ],
-   "t": 1793377800000,
-   "status": "sl",
-   "closed": 1793384100000
-  },
-  {
-   "id": "VVV/USDT:USDT|short|1793426400000",
-   "symbol": "VVV/USDT:USDT",
-   "sym": "VVV",
-   "side": "short",
-   "tf": "15m",
-   "entry": 22.232,
-   "sl": 22.328514285714284,
-   "tp": 22.03897142857143,
-   "zone": [
-    22.26,
-    22.317
-   ],
-   "t": 1793428200000,
-   "status": "sl",
-   "closed": 1793429100000
-  },
-  {
    "id": "BNB/USDT:USDT|long|1793449800000",
    "symbol": "BNB/USDT:USDT",
    "sym": "BNB",
@@ -5088,10 +5054,43 @@
     81.74
    ],
    "t": 1796828400000,
+   "status": "sl",
+   "closed": 1796829300000
+  },
+  {
+   "id": "XAG/USDT:USDT|long|1796877900000",
+   "symbol": "XAG/USDT:USDT",
+   "sym": "XAG",
+   "side": "long",
+   "tf": "15m",
+   "entry": 45.67,
+   "sl": 45.64771428571429,
+   "tp": 45.71457142857143,
+   "zone": [
+    45.67,
+    45.81
+   ],
+   "t": 1796880600000,
+   "status": "open"
+  },
+  {
+   "id": "CL/USDT:USDT|long|1796877000000",
+   "symbol": "CL/USDT:USDT",
+   "sym": "CL",
+   "side": "long",
+   "tf": "15m",
+   "entry": 81.48,
+   "sl": 81.28578571428571,
+   "tp": 81.8684285714286,
+   "zone": [
+    81.3,
+    81.4
+   ],
+   "t": 1796880600000,
    "status": "open"
   }
  ],
- "updated": 1796828400000,
+ "updated": 1796878800000,
  "exchange": "okx",
  "tf": "15m"
 }
