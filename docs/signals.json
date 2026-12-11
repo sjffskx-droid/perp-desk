@@ -1,57 +1,6 @@
 {
  "signals": [
   {
-   "id": "ICP/USDT:USDT|long|1793448900000",
-   "symbol": "ICP/USDT:USDT",
-   "sym": "ICP",
-   "side": "long",
-   "tf": "15m",
-   "entry": 2.49,
-   "sl": 2.482414285714286,
-   "tp": 2.505171428571429,
-   "zone": [
-    2.483,
-    2.489
-   ],
-   "t": 1793450700000,
-   "status": "sl",
-   "closed": 1793452500000
-  },
-  {
-   "id": "TRUMP/USDT:USDT|long|1793449800000",
-   "symbol": "TRUMP/USDT:USDT",
-   "sym": "TRUMP",
-   "side": "long",
-   "tf": "15m",
-   "entry": 1.583,
-   "sl": 1.5745285714285713,
-   "tp": 1.5999428571428573,
-   "zone": [
-    1.575,
-    1.581
-   ],
-   "t": 1793450700000,
-   "status": "sl",
-   "closed": 1793466900000
-  },
-  {
-   "id": "DASH/USDT:USDT|long|1793457000000",
-   "symbol": "DASH/USDT:USDT",
-   "sym": "DASH",
-   "side": "long",
-   "tf": "15m",
-   "entry": 48.13,
-   "sl": 47.911142857142856,
-   "tp": 48.567714285714295,
-   "zone": [
-    47.94,
-    48.12
-   ],
-   "t": 1793466900000,
-   "status": "sl",
-   "closed": 1793475900000
-  },
-  {
    "id": "GIGGLE/USDT:USDT|long|1793466000000",
    "symbol": "GIGGLE/USDT:USDT",
    "sym": "GIGGLE",
@@ -5071,7 +5020,8 @@
     47644.9
    ],
    "t": 1796938200000,
-   "status": "open"
+   "status": "tp",
+   "closed": 1796958000000
   },
   {
    "id": "KORU/USDT:USDT|short|1796935500000",
@@ -5087,10 +5037,59 @@
     6.933
    ],
    "t": 1796938200000,
+   "status": "tp",
+   "closed": 1796952600000
+  },
+  {
+   "id": "ETH/USDT:USDT|long|1796985900000",
+   "symbol": "ETH/USDT:USDT",
+   "sym": "ETH",
+   "side": "long",
+   "tf": "15m",
+   "entry": 1460.74,
+   "sl": 1453.8515,
+   "tp": 1474.517,
+   "zone": [
+    1454.61,
+    1459.5
+   ],
+   "t": 1796986800000,
+   "status": "open"
+  },
+  {
+   "id": "TAO/USDT:USDT|long|1796985900000",
+   "symbol": "TAO/USDT:USDT",
+   "sym": "TAO",
+   "side": "long",
+   "tf": "15m",
+   "entry": 144.41,
+   "sl": 143.6367857142857,
+   "tp": 145.95642857142857,
+   "zone": [
+    143.72,
+    144.61
+   ],
+   "t": 1796986800000,
+   "status": "open"
+  },
+  {
+   "id": "ICP/USDT:USDT|long|1796982300000",
+   "symbol": "ICP/USDT:USDT",
+   "sym": "ICP",
+   "side": "long",
+   "tf": "15m",
+   "entry": 1.538,
+   "sl": 1.5302071428571429,
+   "tp": 1.5535857142857143,
+   "zone": [
+    1.531,
+    1.536
+   ],
+   "t": 1796986800000,
    "status": "open"
   }
  ],
- "updated": 1796936400000,
+ "updated": 1796986800000,
  "exchange": "okx",
  "tf": "15m"
 }
