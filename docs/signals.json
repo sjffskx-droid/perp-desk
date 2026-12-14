@@ -1,23 +1,6 @@
 {
  "signals": [
   {
-   "id": "BCH/USDT:USDT|short|1793529900000",
-   "symbol": "BCH/USDT:USDT",
-   "sym": "BCH",
-   "side": "short",
-   "tf": "15m",
-   "entry": 282.4,
-   "sl": 283.4180714285714,
-   "tp": 280.3638571428571,
-   "zone": [
-    282.93,
-    283.33
-   ],
-   "t": 1793530800000,
-   "status": "sl",
-   "closed": 1793538000000
-  },
-  {
    "id": "LINK/USDT:USDT|short|1793526300000",
    "symbol": "LINK/USDT:USDT",
    "sym": "LINK",
@@ -5071,7 +5054,8 @@
     1417.0
    ],
    "t": 1797148800000,
-   "status": "open"
+   "status": "tp",
+   "closed": 1797149700000
   },
   {
    "id": "UNI/USDT:USDT|long|1797138000000",
@@ -5087,10 +5071,27 @@
     3.987
    ],
    "t": 1797148800000,
+   "status": "sl",
+   "closed": 1797161400000
+  },
+  {
+   "id": "YFI/USDT:USDT|short|1797204600000",
+   "symbol": "YFI/USDT:USDT",
+   "sym": "YFI",
+   "side": "short",
+   "tf": "15m",
+   "entry": 1379.0,
+   "sl": 1384.4,
+   "tp": 1368.1999999999998,
+   "zone": [
+    1382.0,
+    1384.0
+   ],
+   "t": 1797205500000,
    "status": "open"
   }
  ],
- "updated": 1797148800000,
+ "updated": 1797206400000,
  "exchange": "okx",
  "tf": "15m"
 }
