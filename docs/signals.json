@@ -1,23 +1,6 @@
 {
  "signals": [
   {
-   "id": "UNI/USDT:USDT|short|1793634300000",
-   "symbol": "UNI/USDT:USDT",
-   "sym": "UNI",
-   "side": "short",
-   "tf": "15m",
-   "entry": 7.219,
-   "sl": 7.294757142857143,
-   "tp": 7.0674857142857155,
-   "zone": [
-    7.243,
-    7.288
-   ],
-   "t": 1793637900000,
-   "status": "tp",
-   "closed": 1793646900000
-  },
-  {
    "id": "BCH/USDT:USDT|long|1793649600000",
    "symbol": "BCH/USDT:USDT",
    "sym": "BCH",
@@ -5037,7 +5020,8 @@
     1.384
    ],
    "t": 1797331500000,
-   "status": "open"
+   "status": "tp",
+   "closed": 1797337800000
   },
   {
    "id": "CL/USDT:USDT|short|1797329700000",
@@ -5053,7 +5037,8 @@
     76.63
    ],
    "t": 1797331500000,
-   "status": "open"
+   "status": "sl",
+   "closed": 1797333300000
   },
   {
    "id": "MU/USDT:USDT|long|1797313500000",
@@ -5069,7 +5054,8 @@
     750.4
    ],
    "t": 1797331500000,
-   "status": "open"
+   "status": "tp",
+   "closed": 1797337800000
   },
   {
    "id": "BTW/USDT:USDT|short|1797326100000",
@@ -5085,10 +5071,27 @@
     3.9564
    ],
    "t": 1797331500000,
+   "status": "sl",
+   "closed": 1797333300000
+  },
+  {
+   "id": "EDEN/USDT:USDT|short|1797383700000",
+   "symbol": "EDEN/USDT:USDT",
+   "sym": "EDEN",
+   "side": "short",
+   "tf": "15m",
+   "entry": 0.05424,
+   "sl": 0.057289571428571426,
+   "tp": 0.04814085714285714,
+   "zone": [
+    0.05487,
+    0.05708
+   ],
+   "t": 1797396300000,
    "status": "open"
   }
  ],
- "updated": 1797332400000,
+ "updated": 1797397200000,
  "exchange": "okx",
  "tf": "15m"
 }
