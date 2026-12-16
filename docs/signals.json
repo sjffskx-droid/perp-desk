@@ -1,40 +1,6 @@
 {
  "signals": [
   {
-   "id": "BCH/USDT:USDT|long|1793649600000",
-   "symbol": "BCH/USDT:USDT",
-   "sym": "BCH",
-   "side": "long",
-   "tf": "15m",
-   "entry": 276.22,
-   "sl": 274.23207142857143,
-   "tp": 280.1958571428572,
-   "zone": [
-    274.35,
-    275.89
-   ],
-   "t": 1793662200000,
-   "status": "sl",
-   "closed": 1793673900000
-  },
-  {
-   "id": "TAO/USDT:USDT|long|1793679300000",
-   "symbol": "TAO/USDT:USDT",
-   "sym": "TAO",
-   "side": "long",
-   "tf": "15m",
-   "entry": 222.64,
-   "sl": 222.199,
-   "tp": 223.52199999999993,
-   "zone": [
-    222.3,
-    223.23
-   ],
-   "t": 1793682000000,
-   "status": "sl",
-   "closed": 1793683800000
-  },
-  {
    "id": "FIL/USDT:USDT|long|1793679300000",
    "symbol": "FIL/USDT:USDT",
    "sym": "FIL",
@@ -5088,10 +5054,43 @@
     0.05708
    ],
    "t": 1797396300000,
+   "status": "sl",
+   "closed": 1797398100000
+  },
+  {
+   "id": "ANTHROPIC/USDT:USDT|long|1797389100000",
+   "symbol": "ANTHROPIC/USDT:USDT",
+   "sym": "ANTHROPIC",
+   "side": "long",
+   "tf": "15m",
+   "entry": 129.76,
+   "sl": 129.38635714285715,
+   "tp": 130.50728571428567,
+   "zone": [
+    129.52,
+    130.3
+   ],
+   "t": 1797435000000,
+   "status": "open"
+  },
+  {
+   "id": "LTC/USDT:USDT|short|1797434100000",
+   "symbol": "LTC/USDT:USDT",
+   "sym": "LTC",
+   "side": "short",
+   "tf": "15m",
+   "entry": 40.44,
+   "sl": 40.8165,
+   "tp": 39.687,
+   "zone": [
+    40.48,
+    40.78
+   ],
+   "t": 1797435000000,
    "status": "open"
   }
  ],
- "updated": 1797397200000,
+ "updated": 1797433200000,
  "exchange": "okx",
  "tf": "15m"
 }
