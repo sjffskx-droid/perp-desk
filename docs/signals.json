@@ -1,40 +1,6 @@
 {
  "signals": [
   {
-   "id": "MU/USDT:USDT|long|1793740500000",
-   "symbol": "MU/USDT:USDT",
-   "sym": "MU",
-   "side": "long",
-   "tf": "15m",
-   "entry": 852.38,
-   "sl": 847.0267142857143,
-   "tp": 863.0865714285713,
-   "zone": [
-    847.63,
-    852.33
-   ],
-   "t": 1793751300000,
-   "status": "sl",
-   "closed": 1793752200000
-  },
-  {
-   "id": "UNI/USDT:USDT|long|1793747700000",
-   "symbol": "UNI/USDT:USDT",
-   "sym": "UNI",
-   "side": "long",
-   "tf": "15m",
-   "entry": 7.152,
-   "sl": 7.129878571428572,
-   "tp": 7.196242857142857,
-   "zone": [
-    7.134,
-    7.175
-   ],
-   "t": 1793751300000,
-   "status": "sl",
-   "closed": 1793752200000
-  },
-  {
    "id": "WLD/USDT:USDT|long|1793740500000",
    "symbol": "WLD/USDT:USDT",
    "sym": "WLD",
@@ -5054,7 +5020,8 @@
     45280.6
    ],
    "t": 1797499800000,
-   "status": "open"
+   "status": "sl",
+   "closed": 1797502500000
   },
   {
    "id": "BNB/USDT:USDT|short|1797497100000",
@@ -5070,7 +5037,8 @@
     434.71
    ],
    "t": 1797499800000,
-   "status": "open"
+   "status": "sl",
+   "closed": 1797503400000
   },
   {
    "id": "HYPE/USDT:USDT|short|1797497100000",
@@ -5086,10 +5054,43 @@
     65.62
    ],
    "t": 1797499800000,
+   "status": "sl",
+   "closed": 1797500700000
+  },
+  {
+   "id": "ZEC/USDT:USDT|short|1797522300000",
+   "symbol": "ZEC/USDT:USDT",
+   "sym": "ZEC",
+   "side": "short",
+   "tf": "15m",
+   "entry": 662.83,
+   "sl": 683.5409285714286,
+   "tp": 621.4081428571429,
+   "zone": [
+    662.25,
+    682.85
+   ],
+   "t": 1797523200000,
+   "status": "open"
+  },
+  {
+   "id": "TRUMP/USDT:USDT|short|1797522300000",
+   "symbol": "TRUMP/USDT:USDT",
+   "sym": "TRUMP",
+   "side": "short",
+   "tf": "15m",
+   "entry": 0.8117,
+   "sl": 0.8160721428571429,
+   "tp": 0.8029557142857141,
+   "zone": [
+    0.808,
+    0.8152
+   ],
+   "t": 1797523200000,
    "status": "open"
   }
  ],
- "updated": 1797498000000,
+ "updated": 1797523200000,
  "exchange": "okx",
  "tf": "15m"
 }
