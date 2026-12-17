@@ -1,40 +1,6 @@
 {
  "signals": [
   {
-   "id": "WLD/USDT:USDT|long|1793740500000",
-   "symbol": "WLD/USDT:USDT",
-   "sym": "WLD",
-   "side": "long",
-   "tf": "15m",
-   "entry": 0.3724,
-   "sl": 0.3683907142857143,
-   "tp": 0.38041857142857144,
-   "zone": [
-    0.3687,
-    0.3706
-   ],
-   "t": 1793751300000,
-   "status": "sl",
-   "closed": 1793754000000
-  },
-  {
-   "id": "SNXX/USDT:USDT|long|1793738700000",
-   "symbol": "SNXX/USDT:USDT",
-   "sym": "SNXX",
-   "side": "long",
-   "tf": "15m",
-   "entry": 6.333,
-   "sl": 6.235757142857143,
-   "tp": 6.527485714285714,
-   "zone": [
-    6.246,
-    6.312
-   ],
-   "t": 1793751300000,
-   "status": "sl",
-   "closed": 1793754000000
-  },
-  {
    "id": "TAO/USDT:USDT|long|1793772900000",
    "symbol": "TAO/USDT:USDT",
    "sym": "TAO",
@@ -5071,7 +5037,8 @@
     682.85
    ],
    "t": 1797523200000,
-   "status": "open"
+   "status": "sl",
+   "closed": 1797534000000
   },
   {
    "id": "TRUMP/USDT:USDT|short|1797522300000",
@@ -5087,10 +5054,43 @@
     0.8152
    ],
    "t": 1797523200000,
+   "status": "tp",
+   "closed": 1797525000000
+  },
+  {
+   "id": "ZEC/USDT:USDT|short|1797537600000",
+   "symbol": "ZEC/USDT:USDT",
+   "sym": "ZEC",
+   "side": "short",
+   "tf": "15m",
+   "entry": 671.51,
+   "sl": 677.6293571428572,
+   "tp": 659.2712857142856,
+   "zone": [
+    673.16,
+    676.96
+   ],
+   "t": 1797538500000,
+   "status": "open"
+  },
+  {
+   "id": "BCH/USDT:USDT|short|1797537600000",
+   "symbol": "BCH/USDT:USDT",
+   "sym": "BCH",
+   "side": "short",
+   "tf": "15m",
+   "entry": 184.76,
+   "sl": 185.03085714285714,
+   "tp": 184.21828571428568,
+   "zone": [
+    184.62,
+    184.95
+   ],
+   "t": 1797538500000,
    "status": "open"
   }
  ],
- "updated": 1797523200000,
+ "updated": 1797537600000,
  "exchange": "okx",
  "tf": "15m"
 }
