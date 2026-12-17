@@ -1,57 +1,6 @@
 {
  "signals": [
   {
-   "id": "XAG/USDT:USDT|long|1793740500000",
-   "symbol": "XAG/USDT:USDT",
-   "sym": "XAG",
-   "side": "long",
-   "tf": "15m",
-   "entry": 49.79,
-   "sl": 49.478500000000004,
-   "tp": 50.41299999999999,
-   "zone": [
-    49.49,
-    49.68
-   ],
-   "t": 1793751300000,
-   "status": "sl",
-   "closed": 1793758500000
-  },
-  {
-   "id": "YFI/USDT:USDT|long|1793719800000",
-   "symbol": "YFI/USDT:USDT",
-   "sym": "YFI",
-   "side": "long",
-   "tf": "15m",
-   "entry": 2000.0,
-   "sl": 1980.0714285714287,
-   "tp": 2039.8571428571427,
-   "zone": [
-    1981.0,
-    1995.0
-   ],
-   "t": 1793751300000,
-   "status": "sl",
-   "closed": 1793754000000
-  },
-  {
-   "id": "BNB/USDT:USDT|long|1793698200000",
-   "symbol": "BNB/USDT:USDT",
-   "sym": "BNB",
-   "side": "long",
-   "tf": "15m",
-   "entry": 695.22,
-   "sl": 691.2375714285714,
-   "tp": 703.1848571428573,
-   "zone": [
-    691.4,
-    693.63
-   ],
-   "t": 1793751300000,
-   "status": "sl",
-   "closed": 1793756700000
-  },
-  {
    "id": "SOXL/USDT:USDT|long|1793740500000",
    "symbol": "SOXL/USDT:USDT",
    "sym": "SOXL",
@@ -5037,7 +4986,8 @@
     0.7938
    ],
    "t": 1797460200000,
-   "status": "open"
+   "status": "sl",
+   "closed": 1797472800000
   },
   {
    "id": "SOL/USDT:USDT|short|1797434100000",
@@ -5053,7 +5003,8 @@
     54.6
    ],
    "t": 1797460200000,
-   "status": "open"
+   "status": "tp",
+   "closed": 1797463800000
   },
   {
    "id": "DASH/USDT:USDT|short|1797433200000",
@@ -5069,7 +5020,8 @@
     26.55
    ],
    "t": 1797460200000,
-   "status": "open"
+   "status": "sl",
+   "closed": 1797467400000
   },
   {
    "id": "QUANT/USDT:USDT|short|1797430500000",
@@ -5085,10 +5037,59 @@
     112.4
    ],
    "t": 1797460200000,
+   "status": "sl",
+   "closed": 1797464700000
+  },
+  {
+   "id": "TRUMP/USDT:USDT|long|1797474600000",
+   "symbol": "TRUMP/USDT:USDT",
+   "sym": "TRUMP",
+   "side": "long",
+   "tf": "15m",
+   "entry": 0.7959,
+   "sl": 0.7905392857142857,
+   "tp": 0.8066214285714288,
+   "zone": [
+    0.7913,
+    0.7974
+   ],
+   "t": 1797475500000,
+   "status": "open"
+  },
+  {
+   "id": "SOL/USDT:USDT|long|1797474600000",
+   "symbol": "SOL/USDT:USDT",
+   "sym": "SOL",
+   "side": "long",
+   "tf": "15m",
+   "entry": 55.2,
+   "sl": 55.061,
+   "tp": 55.47800000000001,
+   "zone": [
+    55.09,
+    55.29
+   ],
+   "t": 1797475500000,
+   "status": "open"
+  },
+  {
+   "id": "MU/USDT:USDT|long|1797474600000",
+   "symbol": "MU/USDT:USDT",
+   "sym": "MU",
+   "side": "long",
+   "tf": "15m",
+   "entry": 816.28,
+   "sl": 812.228,
+   "tp": 824.384,
+   "zone": [
+    812.66,
+    815.44
+   ],
+   "t": 1797475500000,
    "status": "open"
   }
  ],
- "updated": 1797458400000,
+ "updated": 1797476400000,
  "exchange": "okx",
  "tf": "15m"
 }
