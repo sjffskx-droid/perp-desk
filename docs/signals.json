@@ -1,57 +1,6 @@
 {
  "signals": [
   {
-   "id": "SOXL/USDT:USDT|long|1793740500000",
-   "symbol": "SOXL/USDT:USDT",
-   "sym": "SOXL",
-   "side": "long",
-   "tf": "15m",
-   "entry": 72.77,
-   "sl": 72.48114285714286,
-   "tp": 73.34771428571428,
-   "zone": [
-    72.63,
-    73.46
-   ],
-   "t": 1793751300000,
-   "status": "sl",
-   "closed": 1793752200000
-  },
-  {
-   "id": "SOL/USDT:USDT|long|1793699100000",
-   "symbol": "SOL/USDT:USDT",
-   "sym": "SOL",
-   "side": "long",
-   "tf": "15m",
-   "entry": 92.07,
-   "sl": 91.48635714285714,
-   "tp": 93.23728571428569,
-   "zone": [
-    91.52,
-    91.76
-   ],
-   "t": 1793751300000,
-   "status": "sl",
-   "closed": 1793758500000
-  },
-  {
-   "id": "DASH/USDT:USDT|long|1793698200000",
-   "symbol": "DASH/USDT:USDT",
-   "sym": "DASH",
-   "side": "long",
-   "tf": "15m",
-   "entry": 45.53,
-   "sl": 45.421,
-   "tp": 45.748000000000005,
-   "zone": [
-    45.45,
-    45.64
-   ],
-   "t": 1793751300000,
-   "status": "sl",
-   "closed": 1793752200000
-  },
-  {
    "id": "MU/USDT:USDT|long|1793740500000",
    "symbol": "MU/USDT:USDT",
    "sym": "MU",
@@ -5054,7 +5003,8 @@
     0.7974
    ],
    "t": 1797475500000,
-   "status": "open"
+   "status": "tp",
+   "closed": 1797480000000
   },
   {
    "id": "SOL/USDT:USDT|long|1797474600000",
@@ -5070,7 +5020,8 @@
     55.29
    ],
    "t": 1797475500000,
-   "status": "open"
+   "status": "tp",
+   "closed": 1797478200000
   },
   {
    "id": "MU/USDT:USDT|long|1797474600000",
@@ -5086,10 +5037,59 @@
     815.44
    ],
    "t": 1797475500000,
+   "status": "sl",
+   "closed": 1797478200000
+  },
+  {
+   "id": "BTC/USDT:USDT|short|1797497100000",
+   "symbol": "BTC/USDT:USDT",
+   "sym": "BTC",
+   "side": "short",
+   "tf": "15m",
+   "entry": 44985.5,
+   "sl": 45300.53142857143,
+   "tp": 44355.43714285715,
+   "zone": [
+    45094.3,
+    45280.6
+   ],
+   "t": 1797499800000,
+   "status": "open"
+  },
+  {
+   "id": "BNB/USDT:USDT|short|1797497100000",
+   "symbol": "BNB/USDT:USDT",
+   "sym": "BNB",
+   "side": "short",
+   "tf": "15m",
+   "entry": 432.62,
+   "sl": 434.84914285714285,
+   "tp": 428.1617142857143,
+   "zone": [
+    433.61,
+    434.71
+   ],
+   "t": 1797499800000,
+   "status": "open"
+  },
+  {
+   "id": "HYPE/USDT:USDT|short|1797497100000",
+   "symbol": "HYPE/USDT:USDT",
+   "sym": "HYPE",
+   "side": "short",
+   "tf": "15m",
+   "entry": 65.421,
+   "sl": 65.65722142857143,
+   "tp": 64.94855714285715,
+   "zone": [
+    65.317,
+    65.62
+   ],
+   "t": 1797499800000,
    "status": "open"
   }
  ],
- "updated": 1797476400000,
+ "updated": 1797498000000,
  "exchange": "okx",
  "tf": "15m"
 }
