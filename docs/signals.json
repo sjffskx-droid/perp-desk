@@ -1,23 +1,6 @@
 {
  "signals": [
   {
-   "id": "GIGGLE/USDT:USDT|long|1793802600000",
-   "symbol": "GIGGLE/USDT:USDT",
-   "sym": "GIGGLE",
-   "side": "long",
-   "tf": "15m",
-   "entry": 30.01,
-   "sl": 29.616214285714285,
-   "tp": 30.797571428571434,
-   "zone": [
-    29.63,
-    29.86
-   ],
-   "t": 1793841300000,
-   "status": "tp",
-   "closed": 1793867400000
-  },
-  {
    "id": "ETH/USDT:USDT|short|1793863800000",
    "symbol": "ETH/USDT:USDT",
    "sym": "ETH",
@@ -5020,7 +5003,8 @@
     438.91
    ],
    "t": 1797609600000,
-   "status": "open"
+   "status": "tp",
+   "closed": 1797618600000
   },
   {
    "id": "ICP/USDT:USDT|long|1797608700000",
@@ -5036,7 +5020,8 @@
     1.465
    ],
    "t": 1797609600000,
-   "status": "open"
+   "status": "tp",
+   "closed": 1797611400000
   },
   {
    "id": "XPT/USDT:USDT|long|1797608700000",
@@ -5052,7 +5037,8 @@
     1323.9
    ],
    "t": 1797609600000,
-   "status": "open"
+   "status": "tp",
+   "closed": 1797618600000
   },
   {
    "id": "EGLD/USDT:USDT|long|1797606000000",
@@ -5068,7 +5054,8 @@
     2.43
    ],
    "t": 1797609600000,
-   "status": "open"
+   "status": "sl",
+   "closed": 1797610500000
   },
   {
    "id": "WLD/USDT:USDT|short|1797607800000",
@@ -5084,10 +5071,27 @@
     0.2255
    ],
    "t": 1797609600000,
+   "status": "sl",
+   "closed": 1797615000000
+  },
+  {
+   "id": "STRK/USDT:USDT|long|1797618600000",
+   "symbol": "STRK/USDT:USDT",
+   "sym": "STRK",
+   "side": "long",
+   "tf": "15m",
+   "entry": 0.04359,
+   "sl": 0.04293692857142857,
+   "tp": 0.04489614285714285,
+   "zone": [
+    0.04301,
+    0.04344
+   ],
+   "t": 1797624900000,
    "status": "open"
   }
  ],
- "updated": 1797609600000,
+ "updated": 1797624000000,
  "exchange": "okx",
  "tf": "15m"
 }
