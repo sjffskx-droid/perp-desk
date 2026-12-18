@@ -4935,7 +4935,8 @@
     3702.3
    ],
    "t": 1797550200000,
-   "status": "open"
+   "status": "sl",
+   "closed": 1797554700000
   },
   {
    "id": "YFI/USDT:USDT|long|1797518700000",
@@ -4967,7 +4968,8 @@
     436.27
    ],
    "t": 1797550200000,
-   "status": "open"
+   "status": "sl",
+   "closed": 1797551100000
   },
   {
    "id": "TAO/USDT:USDT|long|1797502500000",
@@ -4983,7 +4985,8 @@
     158.65
    ],
    "t": 1797550200000,
-   "status": "open"
+   "status": "tp",
+   "closed": 1797552900000
   },
   {
    "id": "RIVER/USDT:USDT|long|1797529500000",
@@ -5031,7 +5034,8 @@
     27.81
    ],
    "t": 1797550200000,
-   "status": "open"
+   "status": "tp",
+   "closed": 1797552000000
   },
   {
    "id": "QUANT/USDT:USDT|long|1797525900000",
@@ -5047,7 +5051,8 @@
     115.5
    ],
    "t": 1797550200000,
-   "status": "open"
+   "status": "tp",
+   "closed": 1797552900000
   },
   {
    "id": "VVV/USDT:USDT|long|1797540300000",
@@ -5063,7 +5068,8 @@
     26.199
    ],
    "t": 1797550200000,
-   "status": "open"
+   "status": "tp",
+   "closed": 1797556500000
   },
   {
    "id": "KORU/USDT:USDT|long|1797518700000",
@@ -5079,10 +5085,11 @@
     6.349
    ],
    "t": 1797550200000,
-   "status": "open"
+   "status": "sl",
+   "closed": 1797560100000
   }
  ],
- "updated": 1797548400000,
+ "updated": 1797562800000,
  "exchange": "okx",
  "tf": "15m"
 }
