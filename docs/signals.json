@@ -1,40 +1,6 @@
 {
  "signals": [
   {
-   "id": "ETH/USDT:USDT|short|1793863800000",
-   "symbol": "ETH/USDT:USDT",
-   "sym": "ETH",
-   "side": "short",
-   "tf": "15m",
-   "entry": 2424.26,
-   "sl": 2432.5960714285716,
-   "tp": 2407.5878571428575,
-   "zone": [
-    2424.61,
-    2431.98
-   ],
-   "t": 1793866500000,
-   "status": "tp",
-   "closed": 1793881800000
-  },
-  {
-   "id": "OKB/USDT:USDT|short|1793863800000",
-   "symbol": "OKB/USDT:USDT",
-   "sym": "OKB",
-   "side": "short",
-   "tf": "15m",
-   "entry": 111.47,
-   "sl": 112.02028571428572,
-   "tp": 110.36942857142856,
-   "zone": [
-    111.5,
-    111.98
-   ],
-   "t": 1793866500000,
-   "status": "tp",
-   "closed": 1793876400000
-  },
-  {
    "id": "TAO/USDT:USDT|short|1793851200000",
    "symbol": "TAO/USDT:USDT",
    "sym": "TAO",
@@ -5089,9 +5055,41 @@
    ],
    "t": 1797624900000,
    "status": "open"
+  },
+  {
+   "id": "XPT/USDT:USDT|short|1797635700000",
+   "symbol": "XPT/USDT:USDT",
+   "sym": "XPT",
+   "side": "short",
+   "tf": "15m",
+   "entry": 1326.2,
+   "sl": 1327.4735714285714,
+   "tp": 1323.6528571428573,
+   "zone": [
+    1326.2,
+    1327.3
+   ],
+   "t": 1797636600000,
+   "status": "open"
+  },
+  {
+   "id": "QUANT/USDT:USDT|long|1797635700000",
+   "symbol": "QUANT/USDT:USDT",
+   "sym": "QUANT",
+   "side": "long",
+   "tf": "15m",
+   "entry": 123.1,
+   "sl": 122.415,
+   "tp": 124.46999999999997,
+   "zone": [
+    122.5,
+    123.0
+   ],
+   "t": 1797636600000,
+   "status": "open"
   }
  ],
- "updated": 1797624000000,
+ "updated": 1797634800000,
  "exchange": "okx",
  "tf": "15m"
 }
