@@ -1,57 +1,6 @@
 {
  "signals": [
   {
-   "id": "WLD/USDT:USDT|long|1794001500000",
-   "symbol": "WLD/USDT:USDT",
-   "sym": "WLD",
-   "side": "long",
-   "tf": "15m",
-   "entry": 0.346,
-   "sl": 0.3452878571428571,
-   "tp": 0.34742428571428574,
-   "zone": [
-    0.3455,
-    0.348
-   ],
-   "t": 1794002400000,
-   "status": "sl",
-   "closed": 1794003300000
-  },
-  {
-   "id": "SOXL/USDT:USDT|short|1794014100000",
-   "symbol": "SOXL/USDT:USDT",
-   "sym": "SOXL",
-   "side": "short",
-   "tf": "15m",
-   "entry": 46.56,
-   "sl": 47.316857142857145,
-   "tp": 45.046285714285716,
-   "zone": [
-    46.32,
-    47.27
-   ],
-   "t": 1794015900000,
-   "status": "sl",
-   "closed": 1794041100000
-  },
-  {
-   "id": "MU/USDT:USDT|short|1794014100000",
-   "symbol": "MU/USDT:USDT",
-   "sym": "MU",
-   "side": "short",
-   "tf": "15m",
-   "entry": 695.61,
-   "sl": 699.8618571428572,
-   "tp": 687.1062857142857,
-   "zone": [
-    695.48,
-    699.5
-   ],
-   "t": 1794015900000,
-   "status": "tp",
-   "closed": 1794019500000
-  },
-  {
    "id": "SOXS/USDT:USDT|long|1794014100000",
    "symbol": "SOXS/USDT:USDT",
    "sym": "SOXS",
@@ -5090,10 +5039,59 @@
     0.6021
    ],
    "t": 1797705900000,
+   "status": "sl",
+   "closed": 1797707700000
+  },
+  {
+   "id": "AAVE/USDT:USDT|long|1797715800000",
+   "symbol": "AAVE/USDT:USDT",
+   "sym": "AAVE",
+   "side": "long",
+   "tf": "15m",
+   "entry": 95.94,
+   "sl": 95.74464285714286,
+   "tp": 96.33071428571427,
+   "zone": [
+    95.78,
+    96.1
+   ],
+   "t": 1797716700000,
+   "status": "open"
+  },
+  {
+   "id": "XPD/USDT:USDT|long|1797714000000",
+   "symbol": "XPD/USDT:USDT",
+   "sym": "XPD",
+   "side": "long",
+   "tf": "15m",
+   "entry": 927.7,
+   "sl": 927.4642857142857,
+   "tp": 928.1714285714288,
+   "zone": [
+    927.5,
+    927.7
+   ],
+   "t": 1797716700000,
+   "status": "open"
+  },
+  {
+   "id": "UNI/USDT:USDT|long|1797715800000",
+   "symbol": "UNI/USDT:USDT",
+   "sym": "UNI",
+   "side": "long",
+   "tf": "15m",
+   "entry": 4.502,
+   "sl": 4.4928,
+   "tp": 4.5203999999999995,
+   "zone": [
+    4.495,
+    4.512
+   ],
+   "t": 1797716700000,
    "status": "open"
   }
  ],
- "updated": 1797706800000,
+ "updated": 1797717600000,
  "exchange": "okx",
  "tf": "15m"
 }
