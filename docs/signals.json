@@ -1,57 +1,6 @@
 {
  "signals": [
   {
-   "id": "TAO/USDT:USDT|short|1793851200000",
-   "symbol": "TAO/USDT:USDT",
-   "sym": "TAO",
-   "side": "short",
-   "tf": "15m",
-   "entry": 236.76,
-   "sl": 238.29935714285713,
-   "tp": 233.6812857142857,
-   "zone": [
-    236.94,
-    238.19
-   ],
-   "t": 1793866500000,
-   "status": "tp",
-   "closed": 1793880000000
-  },
-  {
-   "id": "MSTR/USDT:USDT|short|1793863800000",
-   "symbol": "MSTR/USDT:USDT",
-   "sym": "MSTR",
-   "side": "short",
-   "tf": "15m",
-   "entry": 144.06,
-   "sl": 144.95792857142857,
-   "tp": 142.26414285714287,
-   "zone": [
-    144.12,
-    144.9
-   ],
-   "t": 1793866500000,
-   "status": "tp",
-   "closed": 1793880900000
-  },
-  {
-   "id": "BZ/USDT:USDT|long|1793878200000",
-   "symbol": "BZ/USDT:USDT",
-   "sym": "BZ",
-   "side": "long",
-   "tf": "15m",
-   "entry": 96.81,
-   "sl": 95.97721428571428,
-   "tp": 98.47557142857144,
-   "zone": [
-    96.05,
-    96.26
-   ],
-   "t": 1793896200000,
-   "status": "tp",
-   "closed": 1793907000000
-  },
-  {
    "id": "INTC/USDT:USDT|long|1793956500000",
    "symbol": "INTC/USDT:USDT",
    "sym": "INTC",
@@ -5090,9 +5039,57 @@
    "t": 1797636600000,
    "status": "tp",
    "closed": 1797642900000
+  },
+  {
+   "id": "VVV/USDT:USDT|short|1797670800000",
+   "symbol": "VVV/USDT:USDT",
+   "sym": "VVV",
+   "side": "short",
+   "tf": "15m",
+   "entry": 28.012,
+   "sl": 28.215635714285717,
+   "tp": 27.604728571428566,
+   "zone": [
+    28.049,
+    28.199
+   ],
+   "t": 1797672600000,
+   "status": "open"
+  },
+  {
+   "id": "EDEN/USDT:USDT|long|1797669000000",
+   "symbol": "EDEN/USDT:USDT",
+   "sym": "EDEN",
+   "side": "long",
+   "tf": "15m",
+   "entry": 0.08074,
+   "sl": 0.07886014285714286,
+   "tp": 0.08449971428571429,
+   "zone": [
+    0.07917,
+    0.08136
+   ],
+   "t": 1797672600000,
+   "status": "open"
+  },
+  {
+   "id": "EGLD/USDT:USDT|short|1797669900000",
+   "symbol": "EGLD/USDT:USDT",
+   "sym": "EGLD",
+   "side": "short",
+   "tf": "15m",
+   "entry": 2.501,
+   "sl": 2.5157142857142856,
+   "tp": 2.4715714285714285,
+   "zone": [
+    2.499,
+    2.513
+   ],
+   "t": 1797672600000,
+   "status": "open"
   }
  ],
- "updated": 1797649200000,
+ "updated": 1797670800000,
  "exchange": "okx",
  "tf": "15m"
 }
