@@ -1,23 +1,6 @@
 {
  "signals": [
   {
-   "id": "ACT/USDT:USDT|short|1794167100000",
-   "symbol": "ACT/USDT:USDT",
-   "sym": "ACT",
-   "side": "short",
-   "tf": "15m",
-   "entry": 0.009732,
-   "sl": 0.009884114285714287,
-   "tp": 0.009427771428571425,
-   "zone": [
-    0.009779,
-    0.009874
-   ],
-   "t": 1794168000000,
-   "status": "tp",
-   "closed": 1794174300000
-  },
-  {
    "id": "SKHYNIX/USDT:USDT|long|1794160800000",
    "symbol": "SKHYNIX/USDT:USDT",
    "sym": "SKHYNIX",
@@ -4973,7 +4956,8 @@
     43.04
    ],
    "t": 1797786900000,
-   "status": "open"
+   "status": "sl",
+   "closed": 1797807600000
   },
   {
    "id": "STRK/USDT:USDT|long|1797786000000",
@@ -5038,7 +5022,8 @@
     0.5968
    ],
    "t": 1797786900000,
-   "status": "open"
+   "status": "sl",
+   "closed": 1797799500000
   },
   {
    "id": "LTC/USDT:USDT|long|1797786000000",
@@ -5071,7 +5056,8 @@
     46782.2
    ],
    "t": 1797798600000,
-   "status": "open"
+   "status": "sl",
+   "closed": 1797799500000
   },
   {
    "id": "OKB/USDT:USDT|long|1797785100000",
@@ -5087,10 +5073,27 @@
     80.53
    ],
    "t": 1797798600000,
+   "status": "sl",
+   "closed": 1797802200000
+  },
+  {
+   "id": "RIVER/USDT:USDT|short|1797808500000",
+   "symbol": "RIVER/USDT:USDT",
+   "sym": "RIVER",
+   "side": "short",
+   "tf": "15m",
+   "entry": 1.174,
+   "sl": 1.1858742857142857,
+   "tp": 1.1502514285714285,
+   "zone": [
+    1.1632,
+    1.1841
+   ],
+   "t": 1797809400000,
    "status": "open"
   }
  ],
- "updated": 1797796800000,
+ "updated": 1797807600000,
  "exchange": "okx",
  "tf": "15m"
 }
