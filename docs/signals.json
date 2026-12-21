@@ -1,74 +1,6 @@
 {
  "signals": [
   {
-   "id": "BNB/USDT:USDT|long|1794226500000",
-   "symbol": "BNB/USDT:USDT",
-   "sym": "BNB",
-   "side": "long",
-   "tf": "15m",
-   "entry": 685.14,
-   "sl": 682.9988571428572,
-   "tp": 689.4222857142855,
-   "zone": [
-    683.2,
-    684.4
-   ],
-   "t": 1794230100000,
-   "status": "tp",
-   "closed": 1794237300000
-  },
-  {
-   "id": "OKB/USDT:USDT|long|1794226500000",
-   "symbol": "OKB/USDT:USDT",
-   "sym": "OKB",
-   "side": "long",
-   "tf": "15m",
-   "entry": 97.7,
-   "sl": 97.27885714285713,
-   "tp": 98.54228571428574,
-   "zone": [
-    97.33,
-    97.52
-   ],
-   "t": 1794230100000,
-   "status": "sl",
-   "closed": 1794240900000
-  },
-  {
-   "id": "DASH/USDT:USDT|long|1794229200000",
-   "symbol": "DASH/USDT:USDT",
-   "sym": "DASH",
-   "side": "long",
-   "tf": "15m",
-   "entry": 47.88,
-   "sl": 47.61685714285714,
-   "tp": 48.40628571428572,
-   "zone": [
-    47.66,
-    48.0
-   ],
-   "t": 1794230100000,
-   "status": "sl",
-   "closed": 1794231000000
-  },
-  {
-   "id": "ZEC/USDT:USDT|long|1794263400000",
-   "symbol": "ZEC/USDT:USDT",
-   "sym": "ZEC",
-   "side": "long",
-   "tf": "15m",
-   "entry": 1174.28,
-   "sl": 1164.3312857142857,
-   "tp": 1194.1774285714284,
-   "zone": [
-    1165.52,
-    1177.72
-   ],
-   "t": 1794264300000,
-   "status": "sl",
-   "closed": 1794265200000
-  },
-  {
    "id": "TAO/USDT:USDT|short|1794256200000",
    "symbol": "TAO/USDT:USDT",
    "sym": "TAO",
@@ -4939,7 +4871,8 @@
     0.05214
    ],
    "t": 1797786900000,
-   "status": "open"
+   "status": "sl",
+   "closed": 1797834600000
   },
   {
    "id": "EGLD/USDT:USDT|long|1797785100000",
@@ -5074,7 +5007,8 @@
     2.684
    ],
    "t": 1797825600000,
-   "status": "open"
+   "status": "tp",
+   "closed": 1797842700000
   },
   {
    "id": "AAVE/USDT:USDT|short|1797820200000",
@@ -5090,10 +5024,75 @@
     93.62
    ],
    "t": 1797825600000,
+   "status": "sl",
+   "closed": 1797826500000
+  },
+  {
+   "id": "HYPE/USDT:USDT|short|1797840900000",
+   "symbol": "HYPE/USDT:USDT",
+   "sym": "HYPE",
+   "side": "short",
+   "tf": "15m",
+   "entry": 66.436,
+   "sl": 66.83643571428573,
+   "tp": 65.63512857142857,
+   "zone": [
+    66.604,
+    66.799
+   ],
+   "t": 1797853500000,
+   "status": "open"
+  },
+  {
+   "id": "TAO/USDT:USDT|short|1797852600000",
+   "symbol": "TAO/USDT:USDT",
+   "sym": "TAO",
+   "side": "short",
+   "tf": "15m",
+   "entry": 168.47,
+   "sl": 169.23621428571428,
+   "tp": 166.93757142857143,
+   "zone": [
+    168.29,
+    169.15
+   ],
+   "t": 1797853500000,
+   "status": "open"
+  },
+  {
+   "id": "AAVE/USDT:USDT|short|1797850800000",
+   "symbol": "AAVE/USDT:USDT",
+   "sym": "AAVE",
+   "side": "short",
+   "tf": "15m",
+   "entry": 93.6,
+   "sl": 93.76671428571427,
+   "tp": 93.26657142857144,
+   "zone": [
+    93.26,
+    93.71
+   ],
+   "t": 1797853500000,
+   "status": "open"
+  },
+  {
+   "id": "UNI/USDT:USDT|short|1797850800000",
+   "symbol": "UNI/USDT:USDT",
+   "sym": "UNI",
+   "side": "short",
+   "tf": "15m",
+   "entry": 4.397,
+   "sl": 4.432164285714286,
+   "tp": 4.326671428571428,
+   "zone": [
+    4.403,
+    4.429
+   ],
+   "t": 1797853500000,
    "status": "open"
   }
  ],
- "updated": 1797825600000,
+ "updated": 1797854400000,
  "exchange": "okx",
  "tf": "15m"
 }
