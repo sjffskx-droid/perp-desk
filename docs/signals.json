@@ -1,23 +1,6 @@
 {
  "signals": [
   {
-   "id": "XAU/USDT:USDT|long|1794354300000",
-   "symbol": "XAU/USDT:USDT",
-   "sym": "XAU",
-   "side": "long",
-   "tf": "15m",
-   "entry": 4044.8,
-   "sl": 4038.4128571428573,
-   "tp": 4057.574285714286,
-   "zone": [
-    4038.8,
-    4043.7
-   ],
-   "t": 1794357000000,
-   "status": "sl",
-   "closed": 1794358800000
-  },
-  {
    "id": "INJ/USDT:USDT|short|1794351600000",
    "symbol": "INJ/USDT:USDT",
    "sym": "INJ",
@@ -4888,7 +4871,8 @@
     44839.4
    ],
    "t": 1797885900000,
-   "status": "open"
+   "status": "sl",
+   "closed": 1797886800000
   },
   {
    "id": "ZEC/USDT:USDT|short|1797884100000",
@@ -4904,7 +4888,8 @@
     621.9
    ],
    "t": 1797885900000,
-   "status": "open"
+   "status": "tp",
+   "closed": 1797894000000
   },
   {
    "id": "YFI/USDT:USDT|short|1797884100000",
@@ -4920,7 +4905,8 @@
     1399.0
    ],
    "t": 1797885900000,
-   "status": "open"
+   "status": "sl",
+   "closed": 1797886800000
   },
   {
    "id": "SOXL/USDT:USDT|short|1797863400000",
@@ -4936,7 +4922,8 @@
     44.95
    ],
    "t": 1797885900000,
-   "status": "open"
+   "status": "tp",
+   "closed": 1797901200000
   },
   {
    "id": "OKB/USDT:USDT|short|1797884100000",
@@ -4952,7 +4939,8 @@
     77.98
    ],
    "t": 1797885900000,
-   "status": "open"
+   "status": "sl",
+   "closed": 1797886800000
   },
   {
    "id": "SOL/USDT:USDT|short|1797884100000",
@@ -4968,7 +4956,8 @@
     57.23
    ],
    "t": 1797885900000,
-   "status": "open"
+   "status": "sl",
+   "closed": 1797886800000
   },
   {
    "id": "XPD/USDT:USDT|long|1797885000000",
@@ -4984,7 +4973,8 @@
     919.9
    ],
    "t": 1797885900000,
-   "status": "open"
+   "status": "sl",
+   "closed": 1797901200000
   },
   {
    "id": "RIVER/USDT:USDT|short|1797884100000",
@@ -5000,7 +4990,8 @@
     1.0777
    ],
    "t": 1797885900000,
-   "status": "open"
+   "status": "tp",
+   "closed": 1797902100000
   },
   {
    "id": "NVDA/USDT:USDT|short|1797879600000",
@@ -5016,7 +5007,8 @@
     142.08
    ],
    "t": 1797885900000,
-   "status": "open"
+   "status": "sl",
+   "closed": 1797894000000
   },
   {
    "id": "DASH/USDT:USDT|short|1797884100000",
@@ -5032,7 +5024,8 @@
     27.8
    ],
    "t": 1797885900000,
-   "status": "open"
+   "status": "sl",
+   "closed": 1797886800000
   },
   {
    "id": "SKHYNIX/USDT:USDT|short|1797863400000",
@@ -5048,7 +5041,8 @@
     933.7
    ],
    "t": 1797885900000,
-   "status": "open"
+   "status": "tp",
+   "closed": 1797897600000
   },
   {
    "id": "SOXS/USDT:USDT|long|1797863400000",
@@ -5064,7 +5058,8 @@
     33.28
    ],
    "t": 1797885900000,
-   "status": "open"
+   "status": "tp",
+   "closed": 1797890400000
   },
   {
    "id": "UNI/USDT:USDT|short|1797884100000",
@@ -5080,10 +5075,27 @@
     4.27
    ],
    "t": 1797885900000,
+   "status": "sl",
+   "closed": 1797886800000
+  },
+  {
+   "id": "TAO/USDT:USDT|short|1797904800000",
+   "symbol": "TAO/USDT:USDT",
+   "sym": "TAO",
+   "side": "short",
+   "tf": "15m",
+   "entry": 166.73,
+   "sl": 167.22307142857144,
+   "tp": 165.74385714285708,
+   "zone": [
+    166.1,
+    167.15
+   ],
+   "t": 1797905700000,
    "status": "open"
   }
  ],
- "updated": 1797886800000,
+ "updated": 1797904800000,
  "exchange": "okx",
  "tf": "15m"
 }
