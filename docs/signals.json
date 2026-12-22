@@ -1,57 +1,6 @@
 {
  "signals": [
   {
-   "id": "INJ/USDT:USDT|short|1794351600000",
-   "symbol": "INJ/USDT:USDT",
-   "sym": "INJ",
-   "side": "short",
-   "tf": "15m",
-   "entry": 8.076,
-   "sl": 8.15992142857143,
-   "tp": 7.908157142857142,
-   "zone": [
-    8.085,
-    8.153
-   ],
-   "t": 1794357000000,
-   "status": "sl",
-   "closed": 1794359700000
-  },
-  {
-   "id": "BZ/USDT:USDT|long|1794364200000",
-   "symbol": "BZ/USDT:USDT",
-   "sym": "BZ",
-   "side": "long",
-   "tf": "15m",
-   "entry": 90.84,
-   "sl": 90.57971428571427,
-   "tp": 91.36057142857146,
-   "zone": [
-    90.6,
-    90.76
-   ],
-   "t": 1794380400000,
-   "status": "sl",
-   "closed": 1794384900000
-  },
-  {
-   "id": "TAO/USDT:USDT|long|1794357000000",
-   "symbol": "TAO/USDT:USDT",
-   "sym": "TAO",
-   "side": "long",
-   "tf": "15m",
-   "entry": 217.11,
-   "sl": 216.00185714285715,
-   "tp": 219.32628571428575,
-   "zone": [
-    216.11,
-    217.08
-   ],
-   "t": 1794380400000,
-   "status": "tp",
-   "closed": 1794383100000
-  },
-  {
    "id": "NVDA/USDT:USDT|long|1794366000000",
    "symbol": "NVDA/USDT:USDT",
    "sym": "NVDA",
@@ -5092,10 +5041,59 @@
     167.15
    ],
    "t": 1797905700000,
+   "status": "sl",
+   "closed": 1797906600000
+  },
+  {
+   "id": "TAO/USDT:USDT|short|1797916500000",
+   "symbol": "TAO/USDT:USDT",
+   "sym": "TAO",
+   "side": "short",
+   "tf": "15m",
+   "entry": 167.22,
+   "sl": 168.37785714285715,
+   "tp": 164.9042857142857,
+   "zone": [
+    167.31,
+    168.27
+   ],
+   "t": 1797930900000,
+   "status": "open"
+  },
+  {
+   "id": "SOL/USDT:USDT|short|1797916500000",
+   "symbol": "SOL/USDT:USDT",
+   "sym": "SOL",
+   "side": "short",
+   "tf": "15m",
+   "entry": 57.65,
+   "sl": 57.867000000000004,
+   "tp": 57.21599999999999,
+   "zone": [
+    57.65,
+    57.84
+   ],
+   "t": 1797930900000,
+   "status": "open"
+  },
+  {
+   "id": "INJ/USDT:USDT|short|1797920100000",
+   "symbol": "INJ/USDT:USDT",
+   "sym": "INJ",
+   "side": "short",
+   "tf": "15m",
+   "entry": 5.009,
+   "sl": 5.0337000000000005,
+   "tp": 4.9596,
+   "zone": [
+    4.998,
+    5.03
+   ],
+   "t": 1797930900000,
    "status": "open"
   }
  ],
- "updated": 1797904800000,
+ "updated": 1797930000000,
  "exchange": "okx",
  "tf": "15m"
 }
