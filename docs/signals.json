@@ -1,73 +1,6 @@
 {
  "signals": [
   {
-   "id": "YFI/USDT:USDT|long|1794550500000",
-   "symbol": "YFI/USDT:USDT",
-   "sym": "YFI",
-   "side": "long",
-   "tf": "15m",
-   "entry": 1815.0,
-   "sl": 1776.5857142857142,
-   "tp": 1891.8285714285716,
-   "zone": [
-    1778.0,
-    1798.0
-   ],
-   "t": 1794552300000,
-   "status": "sl",
-   "closed": 1794608100000
-  },
-  {
-   "id": "AAVE/USDT:USDT|long|1794550500000",
-   "symbol": "AAVE/USDT:USDT",
-   "sym": "AAVE",
-   "side": "long",
-   "tf": "15m",
-   "entry": 111.47,
-   "sl": 109.80364285714285,
-   "tp": 114.8027142857143,
-   "zone": [
-    109.91,
-    110.91
-   ],
-   "t": 1794552300000,
-   "status": "tp",
-   "closed": 1794576600000
-  },
-  {
-   "id": "BTC/USDT:USDT|short|1794581100000",
-   "symbol": "BTC/USDT:USDT",
-   "sym": "BTC",
-   "side": "short",
-   "tf": "15m",
-   "entry": 68688.1,
-   "sl": 70222.27714285714,
-   "tp": 65619.74571428573,
-   "zone": [
-    69021.3,
-    70187.7
-   ],
-   "t": 1794582000000,
-   "status": "exp"
-  },
-  {
-   "id": "ETH/USDT:USDT|long|1794564000000",
-   "symbol": "ETH/USDT:USDT",
-   "sym": "ETH",
-   "side": "long",
-   "tf": "15m",
-   "entry": 1937.0,
-   "sl": 1929.3709285714285,
-   "tp": 1952.258142857143,
-   "zone": [
-    1930.52,
-    1935.46
-   ],
-   "t": 1794582000000,
-   "status": "sl",
-   "closed": 1794582900000
-  },
-  {
    "id": "BZ/USDT:USDT|long|1794577500000",
    "symbol": "BZ/USDT:USDT",
    "sym": "BZ",
@@ -5075,7 +5008,8 @@
     163.91
    ],
    "t": 1798041600000,
-   "status": "open"
+   "status": "sl",
+   "closed": 1798043400000
   },
   {
    "id": "XPT/USDT:USDT|short|1798032600000",
@@ -5091,10 +5025,75 @@
     1340.7
    ],
    "t": 1798041600000,
+   "status": "sl",
+   "closed": 1798042500000
+  },
+  {
+   "id": "ZEC/USDT:USDT|long|1798057800000",
+   "symbol": "ZEC/USDT:USDT",
+   "sym": "ZEC",
+   "side": "long",
+   "tf": "15m",
+   "entry": 718.98,
+   "sl": 717.1544285714286,
+   "tp": 722.6311428571428,
+   "zone": [
+    717.97,
+    721.82
+   ],
+   "t": 1798059600000,
+   "status": "open"
+  },
+  {
+   "id": "ETH/USDT:USDT|long|1798057800000",
+   "symbol": "ETH/USDT:USDT",
+   "sym": "ETH",
+   "side": "long",
+   "tf": "15m",
+   "entry": 1515.13,
+   "sl": 1512.1896428571429,
+   "tp": 1521.0107142857146,
+   "zone": [
+    1512.75,
+    1515.31
+   ],
+   "t": 1798059600000,
+   "status": "open"
+  },
+  {
+   "id": "TAO/USDT:USDT|long|1798057800000",
+   "symbol": "TAO/USDT:USDT",
+   "sym": "TAO",
+   "side": "long",
+   "tf": "15m",
+   "entry": 167.7,
+   "sl": 166.4552857142857,
+   "tp": 170.18942857142855,
+   "zone": [
+    166.59,
+    167.59
+   ],
+   "t": 1798059600000,
+   "status": "open"
+  },
+  {
+   "id": "SOL/USDT:USDT|long|1798047000000",
+   "symbol": "SOL/USDT:USDT",
+   "sym": "SOL",
+   "side": "long",
+   "tf": "15m",
+   "entry": 58.92,
+   "sl": 58.538785714285716,
+   "tp": 59.682428571428574,
+   "zone": [
+    58.57,
+    58.84
+   ],
+   "t": 1798059600000,
    "status": "open"
   }
  ],
- "updated": 1798041600000,
+ "updated": 1798059600000,
  "exchange": "okx",
  "tf": "15m"
 }
