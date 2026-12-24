@@ -1,74 +1,6 @@
 {
  "signals": [
   {
-   "id": "GIGGLE/USDT:USDT|short|1794603600000",
-   "symbol": "GIGGLE/USDT:USDT",
-   "sym": "GIGGLE",
-   "side": "short",
-   "tf": "15m",
-   "entry": 25.5,
-   "sl": 25.533571428571427,
-   "tp": 25.432857142857145,
-   "zone": [
-    25.45,
-    25.52
-   ],
-   "t": 1794604500000,
-   "status": "tp",
-   "closed": 1794605400000
-  },
-  {
-   "id": "MU/USDT:USDT|short|1794617100000",
-   "symbol": "MU/USDT:USDT",
-   "sym": "MU",
-   "side": "short",
-   "tf": "15m",
-   "entry": 764.65,
-   "sl": 766.9987857142858,
-   "tp": 759.9524285714284,
-   "zone": [
-    764.89,
-    766.76
-   ],
-   "t": 1794618900000,
-   "status": "tp",
-   "closed": 1794622500000
-  },
-  {
-   "id": "DASH/USDT:USDT|short|1794641400000",
-   "symbol": "DASH/USDT:USDT",
-   "sym": "DASH",
-   "side": "short",
-   "tf": "15m",
-   "entry": 39.76,
-   "sl": 40.0805,
-   "tp": 39.11899999999999,
-   "zone": [
-    39.86,
-    40.05
-   ],
-   "t": 1794642300000,
-   "status": "tp",
-   "closed": 1794661200000
-  },
-  {
-   "id": "SOXL/USDT:USDT|short|1794661200000",
-   "symbol": "SOXL/USDT:USDT",
-   "sym": "SOXL",
-   "side": "short",
-   "tf": "15m",
-   "entry": 56.0,
-   "sl": 56.033142857142856,
-   "tp": 55.93371428571429,
-   "zone": [
-    55.94,
-    56.01
-   ],
-   "t": 1794667500000,
-   "status": "sl",
-   "closed": 1794668400000
-  },
-  {
    "id": "BERA/USDT:USDT|short|1794665700000",
    "symbol": "BERA/USDT:USDT",
    "sym": "BERA",
@@ -5095,9 +5027,73 @@
    "t": 1798097400000,
    "status": "tp",
    "closed": 1798099200000
+  },
+  {
+   "id": "RIVER/USDT:USDT|long|1798143300000",
+   "symbol": "RIVER/USDT:USDT",
+   "sym": "RIVER",
+   "side": "long",
+   "tf": "15m",
+   "entry": 1.2716,
+   "sl": 1.2531285714285716,
+   "tp": 1.308542857142857,
+   "zone": [
+    1.2551,
+    1.2713
+   ],
+   "t": 1798144200000,
+   "status": "open"
+  },
+  {
+   "id": "DASH/USDT:USDT|short|1798142400000",
+   "symbol": "DASH/USDT:USDT",
+   "sym": "DASH",
+   "side": "short",
+   "tf": "15m",
+   "entry": 29.31,
+   "sl": 29.478428571428573,
+   "tp": 28.97314285714285,
+   "zone": [
+    29.27,
+    29.46
+   ],
+   "t": 1798144200000,
+   "status": "open"
+  },
+  {
+   "id": "NVDA/USDT:USDT|short|1798142400000",
+   "symbol": "NVDA/USDT:USDT",
+   "sym": "NVDA",
+   "side": "short",
+   "tf": "15m",
+   "entry": 140.92,
+   "sl": 141.33507142857144,
+   "tp": 140.08985714285708,
+   "zone": [
+    141.04,
+    141.28
+   ],
+   "t": 1798144200000,
+   "status": "open"
+  },
+  {
+   "id": "INJ/USDT:USDT|short|1798142400000",
+   "symbol": "INJ/USDT:USDT",
+   "sym": "INJ",
+   "side": "short",
+   "tf": "15m",
+   "entry": 5.134,
+   "sl": 5.148828571428571,
+   "tp": 5.104342857142859,
+   "zone": [
+    5.116,
+    5.145
+   ],
+   "t": 1798144200000,
+   "status": "open"
   }
  ],
- "updated": 1798124400000,
+ "updated": 1798142400000,
  "exchange": "okx",
  "tf": "15m"
 }
