@@ -1,57 +1,6 @@
 {
  "signals": [
   {
-   "id": "BZ/USDT:USDT|long|1794577500000",
-   "symbol": "BZ/USDT:USDT",
-   "sym": "BZ",
-   "side": "long",
-   "tf": "15m",
-   "entry": 94.13,
-   "sl": 93.7375,
-   "tp": 94.91499999999999,
-   "zone": [
-    93.77,
-    93.92
-   ],
-   "t": 1794582000000,
-   "status": "sl",
-   "closed": 1794583800000
-  },
-  {
-   "id": "SOL/USDT:USDT|long|1794564000000",
-   "symbol": "SOL/USDT:USDT",
-   "sym": "SOL",
-   "side": "long",
-   "tf": "15m",
-   "entry": 79.91,
-   "sl": 79.56835714285715,
-   "tp": 80.59328571428568,
-   "zone": [
-    79.62,
-    79.91
-   ],
-   "t": 1794582000000,
-   "status": "sl",
-   "closed": 1794582900000
-  },
-  {
-   "id": "TRUMP/USDT:USDT|long|1794576600000",
-   "symbol": "TRUMP/USDT:USDT",
-   "sym": "TRUMP",
-   "side": "long",
-   "tf": "15m",
-   "entry": 1.098,
-   "sl": 1.0900785714285715,
-   "tp": 1.1138428571428574,
-   "zone": [
-    1.091,
-    1.098
-   ],
-   "t": 1794582000000,
-   "status": "sl",
-   "closed": 1794582900000
-  },
-  {
    "id": "FIL/USDT:USDT|long|1794576600000",
    "symbol": "FIL/USDT:USDT",
    "sym": "FIL",
@@ -5042,7 +4991,8 @@
     721.82
    ],
    "t": 1798059600000,
-   "status": "open"
+   "status": "sl",
+   "closed": 1798060500000
   },
   {
    "id": "ETH/USDT:USDT|long|1798057800000",
@@ -5058,7 +5008,8 @@
     1515.31
    ],
    "t": 1798059600000,
-   "status": "open"
+   "status": "sl",
+   "closed": 1798060500000
   },
   {
    "id": "TAO/USDT:USDT|long|1798057800000",
@@ -5074,7 +5025,8 @@
     167.59
    ],
    "t": 1798059600000,
-   "status": "open"
+   "status": "tp",
+   "closed": 1798064100000
   },
   {
    "id": "SOL/USDT:USDT|long|1798047000000",
@@ -5091,9 +5043,57 @@
    ],
    "t": 1798059600000,
    "status": "open"
+  },
+  {
+   "id": "BZ/USDT:USDT|long|1798074000000",
+   "symbol": "BZ/USDT:USDT",
+   "sym": "BZ",
+   "side": "long",
+   "tf": "15m",
+   "entry": 88.39,
+   "sl": 88.30907142857143,
+   "tp": 88.55185714285714,
+   "zone": [
+    88.32,
+    88.41
+   ],
+   "t": 1798074900000,
+   "status": "open"
+  },
+  {
+   "id": "CL/USDT:USDT|long|1798074000000",
+   "symbol": "CL/USDT:USDT",
+   "sym": "CL",
+   "side": "long",
+   "tf": "15m",
+   "entry": 81.3,
+   "sl": 81.17907142857143,
+   "tp": 81.54185714285713,
+   "zone": [
+    81.19,
+    81.3
+   ],
+   "t": 1798074900000,
+   "status": "open"
+  },
+  {
+   "id": "SPCX/USDT:USDT|short|1798073100000",
+   "symbol": "SPCX/USDT:USDT",
+   "sym": "SPCX",
+   "side": "short",
+   "tf": "15m",
+   "entry": 155.51,
+   "sl": 156.1275,
+   "tp": 154.27499999999998,
+   "zone": [
+    155.77,
+    156.09
+   ],
+   "t": 1798074900000,
+   "status": "open"
   }
  ],
- "updated": 1798059600000,
+ "updated": 1798074000000,
  "exchange": "okx",
  "tf": "15m"
 }
