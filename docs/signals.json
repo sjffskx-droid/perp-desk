@@ -5059,7 +5059,8 @@
     1.1909
    ],
    "t": 1798097400000,
-   "status": "open"
+   "status": "sl",
+   "closed": 1798102800000
   },
   {
    "id": "TRUMP/USDT:USDT|short|1798070400000",
@@ -5075,7 +5076,8 @@
     0.7669
    ],
    "t": 1798097400000,
-   "status": "open"
+   "status": "sl",
+   "closed": 1798100100000
   },
   {
    "id": "GIGGLE/USDT:USDT|long|1798096500000",
@@ -5091,10 +5093,11 @@
     18.72
    ],
    "t": 1798097400000,
-   "status": "open"
+   "status": "tp",
+   "closed": 1798099200000
   }
  ],
- "updated": 1798095600000,
+ "updated": 1798124400000,
  "exchange": "okx",
  "tf": "15m"
 }
