@@ -1,23 +1,6 @@
 {
  "signals": [
   {
-   "id": "BERA/USDT:USDT|short|1794665700000",
-   "symbol": "BERA/USDT:USDT",
-   "sym": "BERA",
-   "side": "short",
-   "tf": "15m",
-   "entry": 0.1029,
-   "sl": 0.10433428571428571,
-   "tp": 0.10003142857142859,
-   "zone": [
-    0.103,
-    0.1042
-   ],
-   "t": 1794667500000,
-   "status": "tp",
-   "closed": 1794669300000
-  },
-  {
    "id": "SNXX/USDT:USDT|short|1794666600000",
    "symbol": "SNXX/USDT:USDT",
    "sym": "SNXX",
@@ -5058,7 +5041,8 @@
     29.46
    ],
    "t": 1798144200000,
-   "status": "open"
+   "status": "sl",
+   "closed": 1798146000000
   },
   {
    "id": "NVDA/USDT:USDT|short|1798142400000",
@@ -5090,10 +5074,27 @@
     5.145
    ],
    "t": 1798144200000,
+   "status": "sl",
+   "closed": 1798145100000
+  },
+  {
+   "id": "SPCX/USDT:USDT|short|1798157700000",
+   "symbol": "SPCX/USDT:USDT",
+   "sym": "SPCX",
+   "side": "short",
+   "tf": "15m",
+   "entry": 155.18,
+   "sl": 155.3092857142857,
+   "tp": 154.92142857142863,
+   "zone": [
+    155.14,
+    155.29
+   ],
+   "t": 1798159500000,
    "status": "open"
   }
  ],
- "updated": 1798142400000,
+ "updated": 1798160400000,
  "exchange": "okx",
  "tf": "15m"
 }
