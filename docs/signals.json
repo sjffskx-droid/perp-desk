@@ -1,74 +1,6 @@
 {
  "signals": [
   {
-   "id": "GIGGLE/USDT:USDT|short|1794792600000",
-   "symbol": "GIGGLE/USDT:USDT",
-   "sym": "GIGGLE",
-   "side": "short",
-   "tf": "15m",
-   "entry": 22.52,
-   "sl": 22.733214285714286,
-   "tp": 22.093571428571426,
-   "zone": [
-    22.57,
-    22.72
-   ],
-   "t": 1794793500000,
-   "status": "sl",
-   "closed": 1794794400000
-  },
-  {
-   "id": "BNB/USDT:USDT|short|1794819600000",
-   "symbol": "BNB/USDT:USDT",
-   "sym": "BNB",
-   "side": "short",
-   "tf": "15m",
-   "entry": 588.98,
-   "sl": 590.6132857142857,
-   "tp": 585.7134285714287,
-   "zone": [
-    589.26,
-    590.4
-   ],
-   "t": 1794820500000,
-   "status": "sl",
-   "closed": 1794824100000
-  },
-  {
-   "id": "TAO/USDT:USDT|short|1794819600000",
-   "symbol": "TAO/USDT:USDT",
-   "sym": "TAO",
-   "side": "short",
-   "tf": "15m",
-   "entry": 188.54,
-   "sl": 189.81657142857142,
-   "tp": 185.98685714285713,
-   "zone": [
-    188.62,
-    189.67
-   ],
-   "t": 1794820500000,
-   "status": "sl",
-   "closed": 1794824100000
-  },
-  {
-   "id": "SOL/USDT:USDT|short|1794819600000",
-   "symbol": "SOL/USDT:USDT",
-   "sym": "SOL",
-   "side": "short",
-   "tf": "15m",
-   "entry": 70.75,
-   "sl": 71.08592857142858,
-   "tp": 70.07814285714284,
-   "zone": [
-    70.68,
-    71.04
-   ],
-   "t": 1794820500000,
-   "status": "sl",
-   "closed": 1794823200000
-  },
-  {
    "id": "TRUMP/USDT:USDT|short|1794816900000",
    "symbol": "TRUMP/USDT:USDT",
    "sym": "TRUMP",
@@ -5076,7 +5008,8 @@
     87.65
    ],
    "t": 1798229700000,
-   "status": "open"
+   "status": "sl",
+   "closed": 1798232400000
   },
   {
    "id": "ORDI/USDT:USDT|long|1798227900000",
@@ -5092,10 +5025,75 @@
     2.263
    ],
    "t": 1798229700000,
+   "status": "sl",
+   "closed": 1798230600000
+  },
+  {
+   "id": "ETH/USDT:USDT|long|1798233300000",
+   "symbol": "ETH/USDT:USDT",
+   "sym": "ETH",
+   "side": "long",
+   "tf": "15m",
+   "entry": 1583.6,
+   "sl": 1571.0462857142857,
+   "tp": 1608.7074285714284,
+   "zone": [
+    1572.0,
+    1575.07
+   ],
+   "t": 1798244100000,
+   "status": "open"
+  },
+  {
+   "id": "HYPE/USDT:USDT|long|1798234200000",
+   "symbol": "HYPE/USDT:USDT",
+   "sym": "HYPE",
+   "side": "long",
+   "tf": "15m",
+   "entry": 69.756,
+   "sl": 69.40669285714286,
+   "tp": 70.45461428571429,
+   "zone": [
+    69.44,
+    69.65
+   ],
+   "t": 1798244100000,
+   "status": "open"
+  },
+  {
+   "id": "VVV/USDT:USDT|long|1798233300000",
+   "symbol": "VVV/USDT:USDT",
+   "sym": "VVV",
+   "side": "long",
+   "tf": "15m",
+   "entry": 32.267,
+   "sl": 32.108714285714285,
+   "tp": 32.58357142857144,
+   "zone": [
+    32.132,
+    32.241
+   ],
+   "t": 1798244100000,
+   "status": "open"
+  },
+  {
+   "id": "XPD/USDT:USDT|long|1798234200000",
+   "symbol": "XPD/USDT:USDT",
+   "sym": "XPD",
+   "side": "long",
+   "tf": "15m",
+   "entry": 942.6,
+   "sl": 941.945,
+   "tp": 943.91,
+   "zone": [
+    942.0,
+    942.2
+   ],
+   "t": 1798244100000,
    "status": "open"
   }
  ],
- "updated": 1798228800000,
+ "updated": 1798243200000,
  "exchange": "okx",
  "tf": "15m"
 }
