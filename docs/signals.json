@@ -1,56 +1,6 @@
 {
  "signals": [
   {
-   "id": "BNB/USDT:USDT|short|1795148100000",
-   "symbol": "BNB/USDT:USDT",
-   "sym": "BNB",
-   "side": "short",
-   "tf": "15m",
-   "entry": 570.09,
-   "sl": 575.5916428571429,
-   "tp": 559.0867142857143,
-   "zone": [
-    572.86,
-    575.35
-   ],
-   "t": 1795158900000,
-   "status": "sl",
-   "closed": 1795170600000
-  },
-  {
-   "id": "XPD/USDT:USDT|long|1795162500000",
-   "symbol": "XPD/USDT:USDT",
-   "sym": "XPD",
-   "side": "long",
-   "tf": "15m",
-   "entry": 900.5,
-   "sl": 889.7992857142857,
-   "tp": 921.9014285714286,
-   "zone": [
-    890.4,
-    895.8
-   ],
-   "t": 1795190400000,
-   "status": "sl",
-   "closed": 1795248900000
-  },
-  {
-   "id": "SOXL/USDT:USDT|short|1795202100000",
-   "symbol": "SOXL/USDT:USDT",
-   "sym": "SOXL",
-   "side": "short",
-   "tf": "15m",
-   "entry": 33.81,
-   "sl": 35.813785714285714,
-   "tp": 29.802428571428578,
-   "zone": [
-    33.52,
-    35.71
-   ],
-   "t": 1795213800000,
-   "status": "exp"
-  },
-  {
    "id": "QUANT/USDT:USDT|long|1795212000000",
    "symbol": "QUANT/USDT:USDT",
    "sym": "QUANT",
@@ -5095,9 +5045,57 @@
    "t": 1798357500000,
    "status": "tp",
    "closed": 1798359300000
+  },
+  {
+   "id": "XAG/USDT:USDT|short|1798412400000",
+   "symbol": "XAG/USDT:USDT",
+   "sym": "XAG",
+   "side": "short",
+   "tf": "15m",
+   "entry": 42.72,
+   "sl": 42.93964285714286,
+   "tp": 42.28071428571428,
+   "zone": [
+    42.75,
+    42.93
+   ],
+   "t": 1798413300000,
+   "status": "open"
+  },
+  {
+   "id": "AAVE/USDT:USDT|short|1798412400000",
+   "symbol": "AAVE/USDT:USDT",
+   "sym": "AAVE",
+   "side": "short",
+   "tf": "15m",
+   "entry": 93.94,
+   "sl": 94.86007142857143,
+   "tp": 92.09985714285713,
+   "zone": [
+    94.24,
+    94.79
+   ],
+   "t": 1798413300000,
+   "status": "open"
+  },
+  {
+   "id": "SOXL/USDT:USDT|long|1798406100000",
+   "symbol": "SOXL/USDT:USDT",
+   "sym": "SOXL",
+   "side": "long",
+   "tf": "15m",
+   "entry": 38.43,
+   "sl": 38.229642857142856,
+   "tp": 38.830714285714286,
+   "zone": [
+    38.26,
+    38.38
+   ],
+   "t": 1798413300000,
+   "status": "open"
   }
  ],
- "updated": 1798398000000,
+ "updated": 1798412400000,
  "exchange": "okx",
  "tf": "15m"
 }
