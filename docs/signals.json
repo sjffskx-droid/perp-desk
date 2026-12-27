@@ -1,108 +1,6 @@
 {
  "signals": [
   {
-   "id": "AAVE/USDT:USDT|short|1795008600000",
-   "symbol": "AAVE/USDT:USDT",
-   "sym": "AAVE",
-   "side": "short",
-   "tf": "15m",
-   "entry": 110.09,
-   "sl": 110.97692857142857,
-   "tp": 108.31614285714286,
-   "zone": [
-    110.43,
-    110.9
-   ],
-   "t": 1795049100000,
-   "status": "tp",
-   "closed": 1795056300000
-  },
-  {
-   "id": "SKHYNIX/USDT:USDT|short|1795005000000",
-   "symbol": "SKHYNIX/USDT:USDT",
-   "sym": "SKHYNIX",
-   "side": "short",
-   "tf": "15m",
-   "entry": 865.8,
-   "sl": 866.9407142857143,
-   "tp": 863.5185714285712,
-   "zone": [
-    862.2,
-    866.4
-   ],
-   "t": 1795049100000,
-   "status": "sl",
-   "closed": 1795050000000
-  },
-  {
-   "id": "XPD/USDT:USDT|short|1795107600000",
-   "symbol": "XPD/USDT:USDT",
-   "sym": "XPD",
-   "side": "short",
-   "tf": "15m",
-   "entry": 923.9,
-   "sl": 927.5571428571428,
-   "tp": 916.5857142857143,
-   "zone": [
-    924.5,
-    927.0
-   ],
-   "t": 1795109400000,
-   "status": "sl",
-   "closed": 1795113000000
-  },
-  {
-   "id": "HYPE/USDT:USDT|short|1795102200000",
-   "symbol": "HYPE/USDT:USDT",
-   "sym": "HYPE",
-   "side": "short",
-   "tf": "15m",
-   "entry": 68.356,
-   "sl": 69.28444999999999,
-   "tp": 66.4991,
-   "zone": [
-    68.455,
-    69.21
-   ],
-   "t": 1795109400000,
-   "status": "sl",
-   "closed": 1795111200000
-  },
-  {
-   "id": "BCH/USDT:USDT|short|1795102200000",
-   "symbol": "BCH/USDT:USDT",
-   "sym": "BCH",
-   "side": "short",
-   "tf": "15m",
-   "entry": 206.96,
-   "sl": 208.87342857142858,
-   "tp": 203.13314285714287,
-   "zone": [
-    207.56,
-    208.72
-   ],
-   "t": 1795109400000,
-   "status": "sl",
-   "closed": 1795112100000
-  },
-  {
-   "id": "GIGGLE/USDT:USDT|short|1795106700000",
-   "symbol": "GIGGLE/USDT:USDT",
-   "sym": "GIGGLE",
-   "side": "short",
-   "tf": "15m",
-   "entry": 22.79,
-   "sl": 22.938285714285715,
-   "tp": 22.493428571428566,
-   "zone": [
-    22.79,
-    22.92
-   ],
-   "t": 1795109400000,
-   "status": "sl",
-   "closed": 1795117500000
-  },
-  {
    "id": "BNB/USDT:USDT|short|1795148100000",
    "symbol": "BNB/USDT:USDT",
    "sym": "BNB",
@@ -4872,7 +4770,8 @@
     49454.5
    ],
    "t": 1798322400000,
-   "status": "open"
+   "status": "sl",
+   "closed": 1798354800000
   },
   {
    "id": "ETH/USDT:USDT|short|1798319700000",
@@ -5091,10 +4990,107 @@
     1394.4
    ],
    "t": 1798335000000,
+   "status": "tp",
+   "closed": 1798337700000
+  },
+  {
+   "id": "ZEC/USDT:USDT|long|1798356600000",
+   "symbol": "ZEC/USDT:USDT",
+   "sym": "ZEC",
+   "side": "long",
+   "tf": "15m",
+   "entry": 811.39,
+   "sl": 808.2627142857143,
+   "tp": 817.6445714285713,
+   "zone": [
+    808.6,
+    812.11
+   ],
+   "t": 1798357500000,
+   "status": "open"
+  },
+  {
+   "id": "ETH/USDT:USDT|long|1798356600000",
+   "symbol": "ETH/USDT:USDT",
+   "sym": "ETH",
+   "side": "long",
+   "tf": "15m",
+   "entry": 1590.3,
+   "sl": 1584.0976428571428,
+   "tp": 1602.7047142857143,
+   "zone": [
+    1584.51,
+    1589.64
+   ],
+   "t": 1798357500000,
+   "status": "open"
+  },
+  {
+   "id": "ICP/USDT:USDT|long|1798356600000",
+   "symbol": "ICP/USDT:USDT",
+   "sym": "ICP",
+   "side": "long",
+   "tf": "15m",
+   "entry": 1.433,
+   "sl": 1.4254214285714284,
+   "tp": 1.4481571428571434,
+   "zone": [
+    1.426,
+    1.432
+   ],
+   "t": 1798357500000,
+   "status": "open"
+  },
+  {
+   "id": "BCH/USDT:USDT|long|1798356600000",
+   "symbol": "BCH/USDT:USDT",
+   "sym": "BCH",
+   "side": "long",
+   "tf": "15m",
+   "entry": 186.75,
+   "sl": 186.0687142857143,
+   "tp": 188.1125714285714,
+   "zone": [
+    186.12,
+    186.68
+   ],
+   "t": 1798357500000,
+   "status": "open"
+  },
+  {
+   "id": "CL/USDT:USDT|short|1798356600000",
+   "symbol": "CL/USDT:USDT",
+   "sym": "CL",
+   "side": "short",
+   "tf": "15m",
+   "entry": 81.05,
+   "sl": 81.07178571428571,
+   "tp": 81.00642857142857,
+   "zone": [
+    81.06,
+    81.07
+   ],
+   "t": 1798357500000,
+   "status": "open"
+  },
+  {
+   "id": "SUI/USDT:USDT|long|1798356600000",
+   "symbol": "SUI/USDT:USDT",
+   "sym": "SUI",
+   "side": "long",
+   "tf": "15m",
+   "entry": 0.5736,
+   "sl": 0.57182,
+   "tp": 0.57716,
+   "zone": [
+    0.572,
+    0.5742
+   ],
+   "t": 1798357500000,
    "status": "open"
   }
  ],
- "updated": 1798333200000,
+ "updated": 1798358400000,
  "exchange": "okx",
  "tf": "15m"
 }
