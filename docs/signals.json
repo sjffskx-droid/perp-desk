@@ -1,23 +1,6 @@
 {
  "signals": [
   {
-   "id": "CL/USDT:USDT|long|1794996000000",
-   "symbol": "CL/USDT:USDT",
-   "sym": "CL",
-   "side": "long",
-   "tf": "15m",
-   "entry": 83.47,
-   "sl": 83.07314285714286,
-   "tp": 84.26371428571429,
-   "zone": [
-    83.11,
-    83.39
-   ],
-   "t": 1794996900000,
-   "status": "tp",
-   "closed": 1795004100000
-  },
-  {
    "id": "AAVE/USDT:USDT|short|1795008600000",
    "symbol": "AAVE/USDT:USDT",
    "sym": "AAVE",
@@ -4905,7 +4888,8 @@
     1580.25
    ],
    "t": 1798322400000,
-   "status": "open"
+   "status": "sl",
+   "closed": 1798329600000
   },
   {
    "id": "BNB/USDT:USDT|short|1798319700000",
@@ -4921,7 +4905,8 @@
     467.24
    ],
    "t": 1798322400000,
-   "status": "open"
+   "status": "sl",
+   "closed": 1798329600000
   },
   {
    "id": "HYPE/USDT:USDT|short|1798319700000",
@@ -4953,7 +4938,8 @@
     185.89
    ],
    "t": 1798322400000,
-   "status": "open"
+   "status": "tp",
+   "closed": 1798333200000
   },
   {
    "id": "FIL/USDT:USDT|short|1798319700000",
@@ -4969,7 +4955,8 @@
     0.4398
    ],
    "t": 1798322400000,
-   "status": "open"
+   "status": "tp",
+   "closed": 1798333200000
   },
   {
    "id": "AAVE/USDT:USDT|short|1798319700000",
@@ -4985,7 +4972,8 @@
     94.47
    ],
    "t": 1798322400000,
-   "status": "open"
+   "status": "tp",
+   "closed": 1798323300000
   },
   {
    "id": "BZ/USDT:USDT|long|1798309800000",
@@ -5001,7 +4989,8 @@
     88.3
    ],
    "t": 1798322400000,
-   "status": "open"
+   "status": "sl",
+   "closed": 1798324200000
   },
   {
    "id": "GIGGLE/USDT:USDT|short|1798319700000",
@@ -5017,7 +5006,8 @@
     18.83
    ],
    "t": 1798322400000,
-   "status": "open"
+   "status": "sl",
+   "closed": 1798323300000
   },
   {
    "id": "SOXL/USDT:USDT|short|1798319700000",
@@ -5033,7 +5023,8 @@
     38.01
    ],
    "t": 1798322400000,
-   "status": "open"
+   "status": "tp",
+   "closed": 1798324200000
   },
   {
    "id": "ANTHROPIC/USDT:USDT|short|1798319700000",
@@ -5049,7 +5040,8 @@
     157.3
    ],
    "t": 1798322400000,
-   "status": "open"
+   "status": "tp",
+   "closed": 1798324200000
   },
   {
    "id": "LIT/USDT:USDT|long|1798321500000",
@@ -5065,7 +5057,8 @@
     2.6364
    ],
    "t": 1798322400000,
-   "status": "open"
+   "status": "tp",
+   "closed": 1798329600000
   },
   {
    "id": "TRB/USDT:USDT|short|1798319700000",
@@ -5081,10 +5074,27 @@
     12.17
    ],
    "t": 1798322400000,
+   "status": "sl",
+   "closed": 1798326000000
+  },
+  {
+   "id": "XPT/USDT:USDT|short|1798311600000",
+   "symbol": "XPT/USDT:USDT",
+   "sym": "XPT",
+   "side": "short",
+   "tf": "15m",
+   "entry": 1393.8,
+   "sl": 1394.4457142857143,
+   "tp": 1392.5085714285713,
+   "zone": [
+    1394.4,
+    1394.4
+   ],
+   "t": 1798335000000,
    "status": "open"
   }
  ],
- "updated": 1798322400000,
+ "updated": 1798333200000,
  "exchange": "okx",
  "tf": "15m"
 }
