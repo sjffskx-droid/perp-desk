@@ -1,39 +1,6 @@
 {
  "signals": [
   {
-   "id": "SKHY/USDT:USDT|short|1795201200000",
-   "symbol": "SKHY/USDT:USDT",
-   "sym": "SKHY",
-   "side": "short",
-   "tf": "15m",
-   "entry": 106.39,
-   "sl": 108.43978571428572,
-   "tp": 102.29042857142856,
-   "zone": [
-    106.36,
-    108.33
-   ],
-   "t": 1795213800000,
-   "status": "exp"
-  },
-  {
-   "id": "TAO/USDT:USDT|long|1795212000000",
-   "symbol": "TAO/USDT:USDT",
-   "sym": "TAO",
-   "side": "long",
-   "tf": "15m",
-   "entry": 175.93,
-   "sl": 174.07342857142856,
-   "tp": 179.6431428571429,
-   "zone": [
-    174.19,
-    175.93
-   ],
-   "t": 1795230900000,
-   "status": "sl",
-   "closed": 1795231800000
-  },
-  {
    "id": "DASH/USDT:USDT|long|1795259700000",
    "symbol": "DASH/USDT:USDT",
    "sym": "DASH",
@@ -5060,7 +5027,8 @@
     94.79
    ],
    "t": 1798413300000,
-   "status": "open"
+   "status": "tp",
+   "closed": 1798441200000
   },
   {
    "id": "SOXL/USDT:USDT|long|1798406100000",
@@ -5093,10 +5061,43 @@
     792.09
    ],
    "t": 1798426800000,
+   "status": "sl",
+   "closed": 1798427700000
+  },
+  {
+   "id": "BNB/USDT:USDT|long|1798455600000",
+   "symbol": "BNB/USDT:USDT",
+   "sym": "BNB",
+   "side": "long",
+   "tf": "15m",
+   "entry": 454.49,
+   "sl": 454.0199285714285,
+   "tp": 455.430142857143,
+   "zone": [
+    454.15,
+    455.27
+   ],
+   "t": 1798458300000,
+   "status": "open"
+  },
+  {
+   "id": "AAVE/USDT:USDT|long|1798456500000",
+   "symbol": "AAVE/USDT:USDT",
+   "sym": "AAVE",
+   "side": "long",
+   "tf": "15m",
+   "entry": 91.17,
+   "sl": 90.9615,
+   "tp": 91.587,
+   "zone": [
+    91.01,
+    91.37
+   ],
+   "t": 1798458300000,
    "status": "open"
   }
  ],
- "updated": 1798426800000,
+ "updated": 1798459200000,
  "exchange": "okx",
  "tf": "15m"
 }
