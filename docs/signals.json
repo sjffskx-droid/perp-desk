@@ -1,23 +1,6 @@
 {
  "signals": [
   {
-   "id": "QUANT/USDT:USDT|long|1795212000000",
-   "symbol": "QUANT/USDT:USDT",
-   "sym": "QUANT",
-   "side": "long",
-   "tf": "15m",
-   "entry": 139.0,
-   "sl": 136.74857142857144,
-   "tp": 143.50285714285712,
-   "zone": [
-    136.9,
-    137.6
-   ],
-   "t": 1795213800000,
-   "status": "sl",
-   "closed": 1795228200000
-  },
-  {
    "id": "SKHY/USDT:USDT|short|1795201200000",
    "symbol": "SKHY/USDT:USDT",
    "sym": "SKHY",
@@ -5060,7 +5043,8 @@
     42.93
    ],
    "t": 1798413300000,
-   "status": "open"
+   "status": "sl",
+   "closed": 1798419600000
   },
   {
    "id": "AAVE/USDT:USDT|short|1798412400000",
@@ -5092,10 +5076,27 @@
     38.38
    ],
    "t": 1798413300000,
+   "status": "sl",
+   "closed": 1798414200000
+  },
+  {
+   "id": "ZEC/USDT:USDT|short|1798425900000",
+   "symbol": "ZEC/USDT:USDT",
+   "sym": "ZEC",
+   "side": "short",
+   "tf": "15m",
+   "entry": 788.7,
+   "sl": 792.6917857142857,
+   "tp": 780.7164285714287,
+   "zone": [
+    786.39,
+    792.09
+   ],
+   "t": 1798426800000,
    "status": "open"
   }
  ],
- "updated": 1798412400000,
+ "updated": 1798426800000,
  "exchange": "okx",
  "tf": "15m"
 }
