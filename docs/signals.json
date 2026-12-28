@@ -1,40 +1,6 @@
 {
  "signals": [
   {
-   "id": "DASH/USDT:USDT|long|1795259700000",
-   "symbol": "DASH/USDT:USDT",
-   "sym": "DASH",
-   "side": "long",
-   "tf": "15m",
-   "entry": 32.47,
-   "sl": 32.185428571428574,
-   "tp": 33.03914285714285,
-   "zone": [
-    32.21,
-    32.42
-   ],
-   "t": 1795260600000,
-   "status": "tp",
-   "closed": 1795266000000
-  },
-  {
-   "id": "QUANT/USDT:USDT|short|1795231800000",
-   "symbol": "QUANT/USDT:USDT",
-   "sym": "QUANT",
-   "side": "short",
-   "tf": "15m",
-   "entry": 134.8,
-   "sl": 135.92928571428573,
-   "tp": 132.54142857142858,
-   "zone": [
-    134.7,
-    135.8
-   ],
-   "t": 1795260600000,
-   "status": "sl",
-   "closed": 1795266000000
-  },
-  {
    "id": "BZ/USDT:USDT|long|1795284000000",
    "symbol": "BZ/USDT:USDT",
    "sym": "BZ",
@@ -5078,7 +5044,8 @@
     455.27
    ],
    "t": 1798458300000,
-   "status": "open"
+   "status": "tp",
+   "closed": 1798461000000
   },
   {
    "id": "AAVE/USDT:USDT|long|1798456500000",
@@ -5094,10 +5061,43 @@
     91.37
    ],
    "t": 1798458300000,
+   "status": "sl",
+   "closed": 1798459200000
+  },
+  {
+   "id": "XAG/USDT:USDT|long|1798494300000",
+   "symbol": "XAG/USDT:USDT",
+   "sym": "XAG",
+   "side": "long",
+   "tf": "15m",
+   "entry": 41.95,
+   "sl": 41.903214285714284,
+   "tp": 42.04357142857144,
+   "zone": [
+    41.91,
+    41.96
+   ],
+   "t": 1798495200000,
+   "status": "open"
+  },
+  {
+   "id": "MINIMAX/USDT:USDT|long|1798491600000",
+   "symbol": "MINIMAX/USDT:USDT",
+   "sym": "MINIMAX",
+   "side": "long",
+   "tf": "15m",
+   "entry": 29.58,
+   "sl": 29.52192857142857,
+   "tp": 29.696142857142853,
+   "zone": [
+    29.53,
+    29.6
+   ],
+   "t": 1798495200000,
    "status": "open"
   }
  ],
- "updated": 1798459200000,
+ "updated": 1798495200000,
  "exchange": "okx",
  "tf": "15m"
 }
