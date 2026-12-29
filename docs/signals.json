@@ -1,40 +1,6 @@
 {
  "signals": [
   {
-   "id": "SOL/USDT:USDT|long|1795266000000",
-   "symbol": "SOL/USDT:USDT",
-   "sym": "SOL",
-   "side": "long",
-   "tf": "15m",
-   "entry": 69.34,
-   "sl": 69.00671428571428,
-   "tp": 70.00657142857145,
-   "zone": [
-    69.03,
-    69.31
-   ],
-   "t": 1795316400000,
-   "status": "sl",
-   "closed": 1795324500000
-  },
-  {
-   "id": "QUANT/USDT:USDT|long|1795280400000",
-   "symbol": "QUANT/USDT:USDT",
-   "sym": "QUANT",
-   "side": "long",
-   "tf": "15m",
-   "entry": 140.2,
-   "sl": 139.32357142857143,
-   "tp": 141.9528571428571,
-   "zone": [
-    139.4,
-    140.2
-   ],
-   "t": 1795316400000,
-   "status": "sl",
-   "closed": 1795323600000
-  },
-  {
    "id": "INJ/USDT:USDT|short|1795314600000",
    "symbol": "INJ/USDT:USDT",
    "sym": "INJ",
@@ -5010,7 +4976,8 @@
     177.79
    ],
    "t": 1798516800000,
-   "status": "open"
+   "status": "tp",
+   "closed": 1798519500000
   },
   {
    "id": "XPT/USDT:USDT|long|1798515000000",
@@ -5026,7 +4993,8 @@
     1406.4
    ],
    "t": 1798516800000,
-   "status": "open"
+   "status": "tp",
+   "closed": 1798524000000
   },
   {
    "id": "SOXL/USDT:USDT|long|1798514100000",
@@ -5042,7 +5010,8 @@
     39.86
    ],
    "t": 1798516800000,
-   "status": "open"
+   "status": "tp",
+   "closed": 1798528500000
   },
   {
    "id": "SNDK/USDT:USDT|long|1798514100000",
@@ -5058,7 +5027,8 @@
     88.54
    ],
    "t": 1798516800000,
-   "status": "open"
+   "status": "sl",
+   "closed": 1798517700000
   },
   {
    "id": "NVDA/USDT:USDT|long|1798514100000",
@@ -5074,7 +5044,8 @@
     142.55
    ],
    "t": 1798516800000,
-   "status": "open"
+   "status": "sl",
+   "closed": 1798517700000
   },
   {
    "id": "KORU/USDT:USDT|long|1798510500000",
@@ -5090,10 +5061,43 @@
     6.229
    ],
    "t": 1798516800000,
+   "status": "tp",
+   "closed": 1798520400000
+  },
+  {
+   "id": "XPD/USDT:USDT|long|1798532100000",
+   "symbol": "XPD/USDT:USDT",
+   "sym": "XPD",
+   "side": "long",
+   "tf": "15m",
+   "entry": 953.7,
+   "sl": 951.1071428571429,
+   "tp": 958.8857142857144,
+   "zone": [
+    951.6,
+    954.2
+   ],
+   "t": 1798547400000,
+   "status": "open"
+  },
+  {
+   "id": "QQQ/USDT:USDT|short|1798542000000",
+   "symbol": "QQQ/USDT:USDT",
+   "sym": "QQQ",
+   "side": "short",
+   "tf": "15m",
+   "entry": 677.64,
+   "sl": 678.1067857142857,
+   "tp": 676.7064285714285,
+   "zone": [
+    677.61,
+    678.05
+   ],
+   "t": 1798547400000,
    "status": "open"
   }
  ],
- "updated": 1798516800000,
+ "updated": 1798545600000,
  "exchange": "okx",
  "tf": "15m"
 }
