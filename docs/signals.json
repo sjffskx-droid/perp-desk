@@ -1,23 +1,6 @@
 {
  "signals": [
   {
-   "id": "XAG/USDT:USDT|long|1795417200000",
-   "symbol": "XAG/USDT:USDT",
-   "sym": "XAG",
-   "side": "long",
-   "tf": "15m",
-   "entry": 42.76,
-   "sl": 42.673071428571426,
-   "tp": 42.93385714285714,
-   "zone": [
-    42.69,
-    42.81
-   ],
-   "t": 1795419000000,
-   "status": "sl",
-   "closed": 1795419900000
-  },
-  {
    "id": "BNB/USDT:USDT|short|1795462200000",
    "symbol": "BNB/USDT:USDT",
    "sym": "BNB",
@@ -4993,7 +4976,8 @@
     0.7634
    ],
    "t": 1798575300000,
-   "status": "open"
+   "status": "sl",
+   "closed": 1798606800000
   },
   {
    "id": "BTW/USDT:USDT|short|1798557300000",
@@ -5026,7 +5010,8 @@
     140.83
    ],
    "t": 1798575300000,
-   "status": "open"
+   "status": "sl",
+   "closed": 1798607700000
   },
   {
    "id": "MU/USDT:USDT|short|1798574400000",
@@ -5042,7 +5027,8 @@
     716.7
    ],
    "t": 1798575300000,
-   "status": "open"
+   "status": "sl",
+   "closed": 1798594200000
   },
   {
    "id": "DASH/USDT:USDT|short|1798592400000",
@@ -5058,7 +5044,8 @@
     29.2
    ],
    "t": 1798593300000,
-   "status": "open"
+   "status": "tp",
+   "closed": 1798594200000
   },
   {
    "id": "BCH/USDT:USDT|short|1798592400000",
@@ -5074,7 +5061,8 @@
     179.28
    ],
    "t": 1798593300000,
-   "status": "open"
+   "status": "sl",
+   "closed": 1798594200000
   },
   {
    "id": "GIGGLE/USDT:USDT|short|1798592400000",
@@ -5090,10 +5078,27 @@
     17.59
    ],
    "t": 1798593300000,
+   "status": "sl",
+   "closed": 1798594200000
+  },
+  {
+   "id": "OKB/USDT:USDT|short|1798617600000",
+   "symbol": "OKB/USDT:USDT",
+   "sym": "OKB",
+   "side": "short",
+   "tf": "15m",
+   "entry": 87.07,
+   "sl": 87.61607142857143,
+   "tp": 85.97785714285712,
+   "zone": [
+    87.24,
+    87.58
+   ],
+   "t": 1798618500000,
    "status": "open"
   }
  ],
- "updated": 1798592400000,
+ "updated": 1798617600000,
  "exchange": "okx",
  "tf": "15m"
 }
