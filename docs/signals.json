@@ -1,57 +1,6 @@
 {
  "signals": [
   {
-   "id": "ENSO/USDT:USDT|short|1795345200000",
-   "symbol": "ENSO/USDT:USDT",
-   "sym": "ENSO",
-   "side": "short",
-   "tf": "15m",
-   "entry": 0.4817,
-   "sl": 0.4884892857142857,
-   "tp": 0.4681214285714287,
-   "zone": [
-    0.4828,
-    0.488
-   ],
-   "t": 1795392000000,
-   "status": "sl",
-   "closed": 1795392900000
-  },
-  {
-   "id": "QQQ/USDT:USDT|long|1795391100000",
-   "symbol": "QQQ/USDT:USDT",
-   "sym": "QQQ",
-   "side": "long",
-   "tf": "15m",
-   "entry": 629.2,
-   "sl": 626.6781428571429,
-   "tp": 634.2437142857143,
-   "zone": [
-    626.86,
-    629.96
-   ],
-   "t": 1795392000000,
-   "status": "sl",
-   "closed": 1795400100000
-  },
-  {
-   "id": "XAU/USDT:USDT|long|1795417200000",
-   "symbol": "XAU/USDT:USDT",
-   "sym": "XAU",
-   "side": "long",
-   "tf": "15m",
-   "entry": 3632.6,
-   "sl": 3627.3864285714285,
-   "tp": 3643.0271428571427,
-   "zone": [
-    3628.2,
-    3634.3
-   ],
-   "t": 1795419000000,
-   "status": "sl",
-   "closed": 1795419900000
-  },
-  {
    "id": "XAG/USDT:USDT|long|1795417200000",
    "symbol": "XAG/USDT:USDT",
    "sym": "XAG",
@@ -5027,7 +4976,8 @@
     173.45
    ],
    "t": 1798575300000,
-   "status": "open"
+   "status": "tp",
+   "closed": 1798578000000
   },
   {
    "id": "TRUMP/USDT:USDT|short|1798573500000",
@@ -5059,7 +5009,8 @@
     0.4515
    ],
    "t": 1798575300000,
-   "status": "open"
+   "status": "sl",
+   "closed": 1798585200000
   },
   {
    "id": "NVDA/USDT:USDT|short|1798568100000",
@@ -5092,9 +5043,57 @@
    ],
    "t": 1798575300000,
    "status": "open"
+  },
+  {
+   "id": "DASH/USDT:USDT|short|1798592400000",
+   "symbol": "DASH/USDT:USDT",
+   "sym": "DASH",
+   "side": "short",
+   "tf": "15m",
+   "entry": 29.19,
+   "sl": 29.217071428571426,
+   "tp": 29.13585714285715,
+   "zone": [
+    29.12,
+    29.2
+   ],
+   "t": 1798593300000,
+   "status": "open"
+  },
+  {
+   "id": "BCH/USDT:USDT|short|1798592400000",
+   "symbol": "BCH/USDT:USDT",
+   "sym": "BCH",
+   "side": "short",
+   "tf": "15m",
+   "entry": 179.26,
+   "sl": 179.34464285714287,
+   "tp": 179.09071428571423,
+   "zone": [
+    178.79,
+    179.28
+   ],
+   "t": 1798593300000,
+   "status": "open"
+  },
+  {
+   "id": "GIGGLE/USDT:USDT|short|1798592400000",
+   "symbol": "GIGGLE/USDT:USDT",
+   "sym": "GIGGLE",
+   "side": "short",
+   "tf": "15m",
+   "entry": 17.59,
+   "sl": 17.59642857142857,
+   "tp": 17.577142857142857,
+   "zone": [
+    17.56,
+    17.59
+   ],
+   "t": 1798593300000,
+   "status": "open"
   }
  ],
- "updated": 1798574400000,
+ "updated": 1798592400000,
  "exchange": "okx",
  "tf": "15m"
 }
