@@ -1,57 +1,6 @@
 {
  "signals": [
   {
-   "id": "ANTHROPIC/USDT:USDT|long|1795553100000",
-   "symbol": "ANTHROPIC/USDT:USDT",
-   "sym": "ANTHROPIC",
-   "side": "long",
-   "tf": "15m",
-   "entry": 80.64,
-   "sl": 79.7505,
-   "tp": 82.419,
-   "zone": [
-    79.83,
-    80.64
-   ],
-   "t": 1795563900000,
-   "status": "sl",
-   "closed": 1795564800000
-  },
-  {
-   "id": "KORU/USDT:USDT|long|1795558500000",
-   "symbol": "KORU/USDT:USDT",
-   "sym": "KORU",
-   "side": "long",
-   "tf": "15m",
-   "entry": 5.506,
-   "sl": 5.396457142857143,
-   "tp": 5.725085714285715,
-   "zone": [
-    5.403,
-    5.465
-   ],
-   "t": 1795563900000,
-   "status": "sl",
-   "closed": 1795564800000
-  },
-  {
-   "id": "MU/USDT:USDT|short|1795590900000",
-   "symbol": "MU/USDT:USDT",
-   "sym": "MU",
-   "side": "short",
-   "tf": "15m",
-   "entry": 607.2,
-   "sl": 611.5931428571429,
-   "tp": 598.4137142857144,
-   "zone": [
-    607.19,
-    611.13
-   ],
-   "t": 1795594500000,
-   "status": "tp",
-   "closed": 1795597200000
-  },
-  {
    "id": "BERA/USDT:USDT|long|1795593600000",
    "symbol": "BERA/USDT:USDT",
    "sym": "BERA",
@@ -5077,7 +5026,8 @@
     905.0
    ],
    "t": 1798668900000,
-   "status": "open"
+   "status": "sl",
+   "closed": 1798671600000
   },
   {
    "id": "VVV/USDT:USDT|short|1798640100000",
@@ -5093,10 +5043,59 @@
     36.546
    ],
    "t": 1798668900000,
+   "status": "sl",
+   "closed": 1798675200000
+  },
+  {
+   "id": "RIVER/USDT:USDT|short|1798678800000",
+   "symbol": "RIVER/USDT:USDT",
+   "sym": "RIVER",
+   "side": "short",
+   "tf": "15m",
+   "entry": 1.6092,
+   "sl": 1.6492314285714287,
+   "tp": 1.5291371428571425,
+   "zone": [
+    1.6259,
+    1.6472
+   ],
+   "t": 1798684200000,
+   "status": "open"
+  },
+  {
+   "id": "SNDK/USDT:USDT|long|1798683300000",
+   "symbol": "SNDK/USDT:USDT",
+   "sym": "SNDK",
+   "side": "long",
+   "tf": "15m",
+   "entry": 86.29,
+   "sl": 85.70935714285714,
+   "tp": 87.45128571428573,
+   "zone": [
+    85.74,
+    86.05
+   ],
+   "t": 1798684200000,
+   "status": "open"
+  },
+  {
+   "id": "MU/USDT:USDT|long|1798683300000",
+   "symbol": "MU/USDT:USDT",
+   "sym": "MU",
+   "side": "long",
+   "tf": "15m",
+   "entry": 700.76,
+   "sl": 696.6825,
+   "tp": 708.915,
+   "zone": [
+    696.87,
+    698.8
+   ],
+   "t": 1798684200000,
    "status": "open"
   }
  ],
- "updated": 1798668000000,
+ "updated": 1798682400000,
  "exchange": "okx",
  "tf": "15m"
 }
