@@ -1,23 +1,6 @@
 {
  "signals": [
   {
-   "id": "QUANT/USDT:USDT|long|1795775400000",
-   "symbol": "QUANT/USDT:USDT",
-   "sym": "QUANT",
-   "side": "long",
-   "tf": "15m",
-   "entry": 150.8,
-   "sl": 149.83714285714285,
-   "tp": 152.72571428571433,
-   "zone": [
-    149.9,
-    150.4
-   ],
-   "t": 1795777200000,
-   "status": "sl",
-   "closed": 1795787100000
-  },
-  {
    "id": "DASH/USDT:USDT|long|1795806900000",
    "symbol": "DASH/USDT:USDT",
    "sym": "DASH",
@@ -5046,7 +5029,8 @@
     49511.3
    ],
    "t": 1798806600000,
-   "status": "open"
+   "status": "tp",
+   "closed": 1798807500000
   },
   {
    "id": "SNDK/USDT:USDT|long|1798804800000",
@@ -5062,7 +5046,8 @@
     84.52
    ],
    "t": 1798806600000,
-   "status": "open"
+   "status": "sl",
+   "closed": 1798812000000
   },
   {
    "id": "NVDA/USDT:USDT|long|1798803900000",
@@ -5078,7 +5063,8 @@
     135.7
    ],
    "t": 1798806600000,
-   "status": "open"
+   "status": "tp",
+   "closed": 1798809300000
   },
   {
    "id": "GIGGLE/USDT:USDT|short|1798805700000",
@@ -5094,10 +5080,27 @@
     17.94
    ],
    "t": 1798806600000,
+   "status": "sl",
+   "closed": 1798808400000
+  },
+  {
+   "id": "AAVE/USDT:USDT|long|1798820100000",
+   "symbol": "AAVE/USDT:USDT",
+   "sym": "AAVE",
+   "side": "long",
+   "tf": "15m",
+   "entry": 95.58,
+   "sl": 95.23335714285714,
+   "tp": 96.2732857142857,
+   "zone": [
+    95.28,
+    95.58
+   ],
+   "t": 1798834500000,
    "status": "open"
   }
  ],
- "updated": 1798804800000,
+ "updated": 1798833600000,
  "exchange": "okx",
  "tf": "15m"
 }
